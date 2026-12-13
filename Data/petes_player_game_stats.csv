@@ -1,0 +1,516 @@
+game_date,opponent,home_away,petes_score,opponent_score,result,player,instat_index,goals,assists,points,time_on_ice,toi_minutes,ev_toi,pp_toi,sh_toi,pims,shifts,shots,shots_on_goal,corsi_plus,corsi_minus,corsi_for%,hits,hits_against,shots_blocked,puck_battles,puck_battles_won,puck_battles_pct,source_pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Adduono,120,0,0,0,09:32,9.53,9.46,0.07,0,0,12,1,1,17,7,10,0,1,0,11,7,64,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Cameron,106,0,0,0,25:03,25.05,17.57,3.9,3.58,2,27,7,3,28,16,12,1,0,1,16,9,56,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Carter,131,0,0,0,12:39,12.65,10.7,0.15,1.8,0,16,5,1,15,4,11,0,0,0,11,6,55,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Clarke,122,0,0,0,07:27,7.45,7.22,0,0.23,0,9,1,0,8,8,0,1,1,0,7,0,0,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Dennis,122,0,2,2,21:10,21.17,12.03,5.62,3.52,0,26,15,9,18,8,10,1,0,0,13,5,38,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Hartnell,129,0,0,0,17:32,17.53,13.01,4.07,0.45,2,20,6,2,14,7,7,0,2,0,18,12,67,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Kolarik,147,1,1,2,18:40,18.67,11.42,5.27,1.98,0,20,6,2,13,4,9,1,0,0,18,11,61,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Levac,137,1,0,1,21:07,21.12,13.01,5.38,2.73,0,25,6,5,25,7,18,2,1,0,17,8,47,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Lutz,131,0,2,2,16:27,16.45,9.75,5.12,1.58,0,19,5,2,13,4,9,0,1,1,10,3,30,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,McCallum,110,0,0,0,16:06,16.1,12.8,3.08,0.22,4,19,4,1,21,14,7,6,0,0,10,9,90,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,McMurray,112,0,0,0,12:09,12.15,11.26,0.32,0.57,2,15,3,1,16,8,8,1,3,0,13,9,69,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Minsky,122,0,0,0,08:45,8.75,7.59,0.93,0.23,0,9,1,0,10,9,1,2,0,0,9,5,56,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Parish,104,0,0,0,09:56,9.93,9.36,0,0.57,0,14,4,3,15,15,0,0,2,0,11,5,45,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Perreault,116,0,1,1,20:10,20.17,14.19,5.75,0.23,2,22,6,4,23,14,9,0,1,0,14,8,57,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Roulston,144,1,0,1,15:19,15.32,11.27,4.05,0,0,14,3,2,14,6,8,0,1,0,15,6,40,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Strohack,119,0,0,0,18:52,18.87,12.8,0.4,5.67,0,20,5,2,17,11,6,0,0,1,9,6,67,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Xu,102,0,0,0,20:32,20.53,17.34,0.02,3.17,0,22,6,6,28,18,10,3,0,2,13,5,38,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-18,KINGSTON FRONTENACS,Home,3,6,L,Young,116,0,0,0,19:14,19.23,12.08,3.92,3.23,0,22,3,3,21,14,7,0,1,2,14,9,64,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Cameron,131,0,0,0,25:32,25.53,12.75,6.03,6.75,0,24,8,4,11,14,-3,0,0,3,16,12,75,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Carter,113,0,0,0,13:46,13.77,12.7,0.2,0.87,2,17,1,0,13,14,-1,0,0,1,13,7,54,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Chavez,104,0,0,0,02:16,2.27,2.27,0,0,0,5,0,0,0,5,-5,0,0,0,0,0,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Clarke,104,0,0,0,02:01,2.02,2.02,0,0,0,5,0,0,0,5,-5,1,0,1,3,2,67,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Dennis,114,0,0,0,24:45,24.75,12.17,8.3,4.28,0,21,9,5,14,11,3,0,0,1,11,5,45,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Hartnell,117,0,0,0,15:35,15.58,12.75,2.5,0.33,0,17,2,2,7,11,-4,0,0,0,15,6,40,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Kolarik,114,0,0,0,20:47,20.78,12,7.35,1.43,0,20,0,0,12,12,0,0,0,0,24,12,50,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Levac,114,0,0,0,22:55,22.92,11.57,7.42,3.93,0,21,2,0,12,10,2,0,0,0,24,11,46,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Lutz,118,0,0,0,18:39,18.65,10.83,7.15,0.67,0,18,3,1,12,8,4,0,0,2,17,8,47,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,McCallum,120,0,0,0,21:13,21.22,16.23,3.72,1.27,0,20,5,2,16,11,5,1,1,0,22,11,50,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,McMurray,149,1,0,1,14:53,14.88,12.81,1.95,0.12,0,18,5,5,15,13,2,0,3,0,15,8,53,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Minsky,106,0,0,0,08:50,8.83,8.61,0,0.22,4,14,0,0,8,13,-5,0,1,0,8,2,25,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Parish,112,0,0,0,07:12,7.2,7.2,0,0,4,11,1,1,8,7,1,1,0,0,5,3,60,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Perreault,112,0,0,0,19:31,19.52,12.72,5.97,0.83,0,19,3,0,8,14,-6,0,0,3,9,4,44,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Roulston,128,0,0,0,15:57,15.95,12.02,3.93,0,0,14,5,2,8,7,1,1,1,0,10,4,40,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Strohack,122,0,0,0,19:39,19.65,13.42,0,6.23,0,21,2,0,12,12,0,1,1,1,15,6,40,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Xu,105,0,0,0,13:48,13.8,12.51,0.42,0.87,0,16,5,1,11,12,-1,0,0,0,9,5,56,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-19,SUDBURY WOLVES,Away,1,2,L,Young,139,0,1,1,22:17,22.28,13.65,4.65,3.98,12,21,6,5,16,5,11,0,1,0,24,14,58,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Cameron,180,2,0,2,18:01,18.02,11.13,1.27,5.62,12,21,7,4,16,12,4,1,0,4,12,4,33,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Carter,122,0,0,0,19:37,19.62,17.47,0,2.15,25,24,2,2,15,30,-15,0,0,0,16,9,56,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Clarke,120,0,0,0,09:21,9.35,9.35,0,0,0,12,1,0,6,14,-8,2,0,0,14,8,57,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Dennis,172,1,2,3,16:25,16.42,13.2,2.52,0.7,0,19,5,3,19,12,7,0,0,0,11,6,55,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Hartnell,141,0,0,0,15:31,15.52,14.04,0.68,0.8,0,20,6,2,27,15,12,0,0,0,10,3,30,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Kolarik,147,1,0,1,18:02,18.03,12.65,2.48,2.9,0,18,9,6,29,19,10,0,1,1,16,10,63,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Levac,166,0,2,2,18:57,18.95,15.27,2.48,1.2,2,21,4,2,20,13,7,0,0,1,22,14,64,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Lutz,133,0,1,1,12:46,12.77,9.29,3.48,0,2,17,2,1,6,9,-3,0,0,0,14,6,43,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,McCallum,140,1,0,1,16:18,16.3,11.6,3.48,1.22,5,19,6,2,27,14,13,2,0,1,11,4,36,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,McMurray,125,0,1,1,12:04,12.07,10.32,0,1.75,0,17,2,1,5,16,-11,0,0,0,21,14,67,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Minsky,125,0,0,0,11:30,11.5,10.65,0,0.85,0,14,2,2,11,12,-1,0,1,0,17,8,47,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Novotny,212,2,3,5,17:54,17.9,14.57,2.45,0.88,0,21,12,7,23,12,11,0,1,0,18,16,89,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Parish,123,0,0,0,12:01,12.02,10.85,0.02,1.15,2,17,0,0,6,19,-13,0,0,2,6,5,83,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Perreault,153,0,0,0,20:39,20.65,16.9,3.72,0.03,2,25,9,7,30,12,18,0,0,0,11,2,18,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Roulston,127,0,0,0,13:41,13.68,10.16,3.52,0,2,17,3,2,9,11,-2,0,0,1,11,5,45,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Strohack,137,0,0,0,21:22,21.37,16.62,0.37,4.38,4,26,2,1,21,17,4,0,0,2,11,5,45,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Xu,116,0,0,0,18:50,18.83,16.18,0,2.65,0,21,1,0,15,26,-11,1,0,2,17,8,47,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-25,SARNIA STING,Home,7,4,W,Young,134,0,1,1,18:52,18.87,10.72,3.57,4.58,0,21,7,0,25,17,8,0,1,2,16,9,56,Peterborough_Petes_-_Sarnia_Sting._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Adduono,130,0,0,0,10:40,10.67,10.67,0,0,0,12,3,2,7,11,-4,1,2,0,6,4,67,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Cameron,144,0,0,0,27:00,27,17.28,6,3.72,0,26,10,3,12,14,-2,1,2,2,9,6,67,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Clarke,139,1,0,1,09:11,9.18,9.11,0.07,0,5,12,2,2,10,9,1,0,1,0,5,1,20,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Dennis,130,0,0,0,22:40,22.67,14.8,5.9,1.97,10,20,7,5,18,7,11,0,0,0,14,9,64,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Kolarik,134,0,0,0,17:50,17.83,9.46,6.12,2.25,0,18,3,1,6,10,-4,1,2,0,15,8,53,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Levac,128,0,0,0,21:22,21.37,14.57,5.62,1.18,0,19,1,1,17,9,8,0,2,1,16,10,63,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Lutz,133,0,0,0,19:11,19.18,16.51,2.67,0,2,22,3,1,12,15,-3,1,5,0,15,7,47,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,McCallum,147,0,1,1,16:43,16.72,11.37,3.55,1.8,2,20,3,3,11,9,2,2,2,0,12,8,67,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,McMurray,120,0,0,0,08:36,8.6,8.53,0.07,0,0,10,1,1,7,9,-2,2,2,0,13,7,54,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Minsky,135,0,0,0,10:38,10.63,10.63,0,0,0,13,3,2,7,9,-2,1,2,0,15,8,53,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Novotny,128,0,0,0,20:33,20.55,14.11,6.07,0.37,0,18,13,6,18,7,11,0,1,0,20,11,55,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Parish,130,0,1,1,09:53,9.88,9.81,0.07,0,0,11,1,1,10,11,-1,1,2,1,9,6,67,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Perreault,126,0,0,0,22:30,22.5,18.05,2.9,1.55,0,23,3,2,15,16,-1,0,0,2,19,11,58,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Radley,118,0,0,0,11:41,11.68,11.68,0,0,0,14,1,0,16,10,6,1,1,1,2,0,0,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Roulston,137,0,0,0,13:02,13.03,9.78,3.25,0,0,16,1,1,8,9,-1,0,0,0,11,5,45,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Strohack,137,0,0,0,16:45,16.75,14.58,0,2.17,2,24,0,0,11,12,-1,0,1,0,10,4,40,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Xu,126,0,1,1,19:38,19.63,16.53,0,3.1,0,22,6,5,21,13,8,1,2,0,11,6,55,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-26,BRANTFORD BULLDOGS,Away,2,5,L,Young,150,1,0,1,16:52,16.87,11.22,2.67,2.98,0,19,4,3,10,10,0,0,2,0,16,6,38,Brantford_Bulldogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Cameron,148,0,1,1,25:07,25.12,21.3,0,3.82,0,28,7,4,29,15,14,0,2,2,10,5,50,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Chavez,129,0,0,0,06:37,6.62,6.62,0,0,0,10,2,2,5,3,2,2,2,0,4,1,25,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Clarke,126,0,0,0,07:59,7.98,7.98,0,0,0,10,0,0,2,11,-9,1,1,1,4,2,50,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Dennis,128,0,1,1,19:41,19.68,16.43,1.3,1.95,0,20,4,3,24,17,7,0,0,0,12,3,25,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Kolarik,142,1,1,2,20:56,20.93,17.5,1.3,2.13,0,20,7,5,18,12,6,0,1,2,14,7,50,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Levac,148,1,1,2,16:52,16.87,15.2,1.3,0.37,0,22,5,2,25,15,10,1,3,1,11,6,55,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Lutz,121,0,0,0,15:28,15.47,15.45,0.02,0,0,18,1,0,11,14,-3,1,1,1,7,5,71,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,McCallum,130,0,0,0,18:11,18.18,17.64,0.07,0.47,12,21,1,1,20,10,10,4,1,0,12,9,75,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,McMurray,116,0,0,0,10:53,10.88,10.21,0,0.67,0,12,2,1,2,14,-12,0,0,0,8,3,38,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Minsky,120,0,0,0,13:21,13.35,13.32,0.03,0,2,18,2,2,9,12,-3,2,1,0,9,5,56,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Novotny,137,1,1,2,20:46,20.77,17.9,1.3,1.57,0,24,13,4,27,18,9,5,3,0,26,13,50,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Parish,111,0,0,0,10:47,10.78,9.53,0,1.25,0,12,0,0,2,15,-13,1,4,3,6,2,33,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Perreault,112,0,0,0,16:44,16.73,16.73,0,0,2,21,1,0,9,15,-6,0,0,1,11,5,45,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Radley,114,0,0,0,15:09,15.15,15.15,0,0,0,16,1,0,7,15,-8,1,1,2,10,3,30,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Roulston,131,0,0,0,10:25,10.42,10.42,0,0,12,12,1,1,9,4,5,1,1,0,10,4,40,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Strohack,146,0,1,1,24:36,24.6,20.93,0,3.67,2,27,3,2,27,15,12,2,1,2,15,10,67,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Xu,125,0,0,0,20:39,20.65,18.62,0,2.03,0,23,2,1,7,18,-11,1,0,1,20,11,55,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-09-27,OTTAWA 67'S,Home,3,6,L,Young,127,0,0,0,18:31,18.52,17.33,0.07,1.12,0,19,4,2,17,11,6,1,1,0,17,11,65,Peterborough_Petes_-_Ottawa_67`s._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Cameron,135,0,0,0,25:28,25.47,16.89,5.13,3.45,2,26,5,4,16,15,1,0,1,1,20,12,60,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Clarke,119,0,0,0,06:26,6.43,6.43,0,0,0,6,0,0,2,5,-3,0,0,0,8,4,50,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Dennis,141,0,1,1,19:55,19.92,11.55,4.95,3.42,0,17,4,3,13,10,3,0,0,0,6,4,67,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Hankai,142,0,0,0,21:23,21.38,17.7,0,3.68,0,23,5,1,16,16,0,0,0,0,13,6,46,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Karmiris,146,1,0,1,11:49,11.82,11.82,0,0,0,12,4,3,12,8,4,0,0,1,6,3,50,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Kolarik,146,1,0,1,19:29,19.48,12.53,4.95,2,2,21,4,4,6,20,-14,2,0,3,14,4,29,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Levac,140,0,1,1,18:30,18.5,12.1,4.95,1.45,0,17,5,3,15,8,7,0,1,0,10,3,30,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Lutz,127,1,0,1,13:53,13.88,11.91,1.97,0,2,16,3,2,6,20,-14,0,1,0,8,4,50,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,McCallum,142,0,2,2,16:19,16.32,12.75,2.15,1.42,0,19,3,3,11,10,1,2,1,1,11,6,55,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Minsky,125,0,0,0,12:53,12.88,11.7,0,1.18,0,12,0,0,7,9,-2,0,3,0,19,7,37,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Novotny,157,1,0,1,20:26,20.43,12.9,4.78,2.75,0,18,10,5,15,6,9,1,1,1,12,6,50,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Parish,130,0,0,0,12:06,12.1,10.6,0,1.5,0,13,2,2,7,6,1,0,0,0,16,8,50,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Perreault,146,0,1,1,19:54,19.9,17.06,1.97,0.87,0,25,1,0,16,16,0,0,1,2,16,11,69,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Radley,122,0,1,1,09:15,9.25,9.25,0,0,0,12,1,0,5,8,-3,0,1,0,13,11,85,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Roulston,127,0,1,1,11:07,11.12,8.97,2.15,0,0,12,0,0,4,14,-10,0,0,0,7,4,57,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Strohack,131,0,0,0,23:48,23.8,18.4,0,5.4,0,23,2,2,16,17,-1,0,0,0,15,7,47,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Xu,123,0,0,0,14:22,14.37,11.59,0.18,2.6,2,16,2,1,5,12,-7,2,1,0,7,5,71,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-02,ERIE OTTERS,Home,4,0,W,Young,143,0,1,1,17:26,17.43,12.84,2.32,2.27,0,21,2,0,13,10,3,0,0,0,27,11,41,Peterborough_Petes_-_Erie_Otters._Match_report_(eng).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Cameron,139,0,0,0,23:45,23.75,20.14,2.68,0.93,0,24,9,4,30,19,11,0,0,4,13,8,62,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Carter,104,0,0,0,09:57,9.95,9.95,0,0,2,15,2,2,17,12,5,0,0,0,2,0,0,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Dennis,164,1,0,1,22:20,22.33,17.43,4.6,0.3,0,23,8,2,31,11,20,0,1,0,8,6,75,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Hankai,139,0,0,0,19:45,19.75,19.23,0,0.52,0,22,3,3,22,17,5,0,2,0,7,4,57,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Karmiris,117,0,0,0,09:25,9.42,9.42,0,0,0,12,0,0,8,8,0,0,1,1,3,1,33,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Kolarik,155,1,1,2,22:40,22.67,18.35,3.85,0.47,0,24,8,6,33,20,13,0,0,1,20,11,55,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Levac,137,0,0,0,21:31,21.52,17.67,3.85,0,0,22,3,2,27,13,14,0,1,2,18,7,39,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Lutz,117,0,0,0,19:37,19.62,17.67,1.95,0,0,20,15,6,31,21,10,0,0,0,8,5,63,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,McCallum,142,0,0,0,18:53,18.88,16.76,1.47,0.65,10,20,3,3,26,13,13,1,1,0,12,6,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Minsky,153,1,1,2,11:43,11.72,11.24,0,0.48,0,15,3,2,20,8,12,0,1,1,10,2,20,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Novotny,132,0,0,0,25:52,25.87,21.72,3.83,0.32,0,25,16,8,33,15,18,0,1,0,13,5,38,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Parish,104,0,0,0,08:34,8.57,8.57,0,0,0,11,0,0,10,11,-1,1,0,1,4,2,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Perreault,128,0,0,0,19:30,19.5,18.1,1.4,0,0,24,3,2,21,16,5,0,0,1,14,9,64,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Radley,106,0,0,0,03:37,3.62,3.62,0,0,0,6,0,0,2,3,-1,0,0,0,3,2,67,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Roulston,119,0,1,1,14:09,14.15,12.67,1.48,0,0,17,5,4,19,15,4,0,0,1,12,6,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Strohack,141,0,1,1,21:07,21.12,20.19,0,0.93,0,23,5,2,31,19,12,3,1,1,8,4,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Xu,114,0,0,0,11:40,11.67,11.15,0,0.52,0,17,3,2,19,12,7,0,0,2,6,3,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-03,KINGSTON FRONTENACS,Away,3,5,L,Young,141,0,1,1,16:34,16.57,14.44,1.48,0.65,0,21,4,3,18,12,6,1,0,1,17,9,53,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (2).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Cameron,148,1,0,1,25:54,25.9,15.6,3.3,7,0,28,5,4,8,10,-2,2,1,1,3,1,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Carter,131,0,0,0,11:18,11.3,10.98,0,0.32,0,17,1,0,10,3,7,2,1,0,4,2,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Cooper,136,0,0,0,17:15,17.25,11.07,5.2,0.98,0,20,6,3,7,7,0,0,1,0,3,1,2,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Hankai,139,0,0,0,19:47,19.78,15.81,0.07,3.9,5,23,0,0,11,9,2,2,1,2,8,4,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Karmiris,116,0,0,0,10:44,10.73,10.73,0,0,0,14,1,0,9,6,3,0,0,0,4,0,3,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Kolarik,138,0,0,0,19:20,19.33,11.23,4.3,3.8,2,23,7,6,10,5,5,0,0,1,7,6,4,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Levac,179,1,1,2,19:04,19.07,10.9,4.37,3.8,15,22,8,7,15,2,13,2,4,0,6,2,6,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Lutz,130,0,0,0,13:57,13.95,11.15,2.8,0,0,15,1,0,7,6,1,0,0,0,6,6,4,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,McCallum,130,0,1,1,16:49,16.82,11.77,3.5,1.55,14,21,2,2,8,7,1,2,2,0,3,2,2,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,McMurray,131,0,0,0,13:16,13.27,10.72,0.07,2.48,0,17,3,1,10,7,3,0,0,0,3,1,3,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Minsky,126,0,0,0,09:38,9.63,9.56,0.07,0,0,13,0,0,10,4,6,1,0,0,7,3,5,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Novotny,154,0,2,2,16:29,16.48,11.24,4.27,0.97,0,20,5,3,13,3,10,2,1,0,5,4,3,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Parish,131,0,0,0,10:54,10.9,9.11,0.07,1.72,0,14,2,1,11,4,7,1,0,1,4,1,3,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Perreault,130,0,0,0,20:38,20.63,15.65,3.33,1.65,12,25,2,1,19,8,11,0,0,1,4,2,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Roulston,150,1,0,1,13:22,13.37,11.37,2,0,0,17,3,3,15,4,11,2,1,0,7,3,7,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Strohack,140,0,1,1,21:25,21.42,16.5,0,4.92,4,23,6,1,19,9,10,1,1,1,7,3,2,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Xu,140,0,0,0,13:11,13.18,11.76,0,1.42,0,17,3,2,15,1,14,0,0,0,7,4,NA,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-10,SUDBURY WOLVES,Away,3,7,L,Young,128,0,1,1,17:19,17.32,9.92,3.48,3.92,0,22,4,1,8,5,3,0,0,1,8,1,5,Sudbury_Wolves_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Cameron,137,0,1,1,22:56,22.93,11.3,6.08,5.55,0,23,4,2,10,4,6,1,0,3,16,11,69,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Carter,116,0,0,0,07:07,7.12,7,0.12,0,0,9,0,0,8,6,2,0,0,0,5,4,80,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Cooper,137,1,1,2,18:28,18.47,10.35,7.07,1.05,0,21,7,4,10,4,6,0,0,0,9,2,22,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Hankai,118,0,0,0,11:53,11.88,11.73,0.15,0,2,13,3,1,13,5,8,0,0,1,10,7,70,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Hartnell,124,0,0,0,12:22,12.37,10.45,0.02,1.9,0,15,1,1,11,9,2,0,0,0,15,7,47,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Karmiris,131,0,0,0,12:02,12.03,11.78,0.12,0.13,0,13,0,0,16,6,10,0,0,0,9,5,56,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Kolarik,122,1,0,1,20:04,20.07,10.73,6.87,2.47,2,24,5,2,9,8,1,1,1,0,12,8,67,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Lutz,129,0,0,0,15:02,15.03,10.21,4.82,0,4,19,6,2,13,6,7,0,1,0,10,6,60,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,McCallum,136,0,0,0,19:49,19.82,10.92,6.5,2.4,0,21,6,1,11,5,6,1,1,2,10,6,60,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,McMurray,136,0,0,0,15:41,15.68,9.42,4.23,2.03,0,20,2,1,9,4,5,0,0,0,10,6,60,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Minsky,117,0,0,0,12:41,12.68,12.46,0,0.22,0,16,1,1,15,10,5,0,0,0,17,6,35,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Novotny,138,0,0,0,21:11,21.18,14.59,6.52,0.07,0,20,12,6,14,7,7,0,0,0,20,6,30,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Parish,128,0,0,0,12:57,12.95,9.8,0.12,3.03,0,18,1,1,8,4,4,0,1,2,14,9,64,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Perreault,137,0,1,1,21:09,21.15,14.8,5.37,0.98,0,25,4,2,19,5,14,0,0,0,7,5,71,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Roulston,124,0,0,0,15:52,15.87,11.07,4.75,0.05,0,16,1,0,13,9,4,0,0,0,13,3,23,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Strohack,136,0,0,0,19:07,19.12,12.5,0,6.62,0,23,4,2,12,6,6,0,2,2,11,8,73,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Xu,130,0,0,0,13:26,13.43,12.96,0.12,0.35,0,14,4,2,14,9,5,0,2,1,15,9,60,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-11,SAULT STE. MARIE GREYHOUNDS,Away,2,1,W,Young,132,0,0,0,20:51,20.85,11.8,5,4.05,0,22,2,1,13,3,10,0,0,0,22,9,41,Sault_Ste._Marie_Greyhounds_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Cameron,128,0,0,0,24:09,24.15,14.33,2.7,7.12,0,21,4,0,12,17,-5,7,0,2,22,15,68,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Clarke,119,0,0,0,07:14,7.23,7.23,0,0,0,8,2,1,3,9,-6,2,0,2,4,3,75,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Dennis,143,0,0,0,21:24,21.4,17.2,2.68,1.52,0,19,4,1,24,11,13,0,0,1,8,3,38,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Hankai,126,0,0,0,18:32,18.53,15.36,0,3.17,0,18,2,0,10,12,-2,1,3,2,17,7,41,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Hartnell,123,0,0,0,13:55,13.92,12.99,0,0.93,2,17,4,2,9,15,-6,0,2,1,18,12,67,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Kolarik,132,0,0,0,20:17,20.28,12.96,2.67,4.65,0,23,3,1,19,7,12,1,1,1,15,6,40,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Lutz,107,0,0,0,15:45,15.75,13.43,1.3,1.02,2,17,1,0,11,11,0,0,3,2,20,10,50,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Marentette,118,0,0,0,08:11,8.18,8.18,0,0,0,8,0,0,4,11,-7,0,1,1,7,2,29,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,McCallum,127,0,0,0,20:34,20.57,16.02,2.67,1.88,2,20,2,1,19,15,4,3,2,0,18,12,67,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,McMurray,130,0,1,1,11:24,11.4,7.03,1.32,3.05,0,15,1,1,5,3,2,1,3,1,15,6,40,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Minsky,150,1,0,1,12:35,12.58,11.35,0,1.23,4,19,1,1,12,7,5,0,3,1,20,10,50,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Novotny,127,0,0,0,22:26,22.43,18.88,2.67,0.88,0,20,9,7,22,15,7,0,3,0,25,15,60,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Parish,119,0,0,0,09:33,9.55,7.88,0,1.67,0,13,1,0,3,10,-7,0,3,1,12,6,50,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Perreault,127,0,0,0,17:47,17.78,16.05,1.28,0.45,0,22,2,1,16,10,6,2,0,0,14,9,64,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Roulston,122,0,0,0,10:48,10.8,9.48,1.32,0,0,12,5,4,5,1,4,0,0,0,11,5,45,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Strohack,125,0,0,0,20:23,20.38,14.01,0,6.37,2,21,0,0,15,9,6,2,2,2,16,11,69,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Xu,123,0,0,0,16:13,16.22,14.64,0,1.58,0,17,3,2,8,9,-1,4,2,1,18,8,44,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-13,NORTH BAY BATTALION,Away,1,3,L,Young,138,0,0,0,21:23,21.38,16.23,1.32,3.83,0,22,5,3,20,8,12,1,1,1,26,14,54,North_Bay_Battalion_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Cameron,140,0,1,1,21:26,21.43,14.4,0.8,6.23,0,23,3,1,19,10,9,1,0,2,11,6,NA,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Clarke,128,0,0,0,05:45,5.75,5.75,0,0,0,10,2,1,6,1,5,0,0,0,5,0,3,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Dennis,153,1,0,1,23:26,23.43,17.21,4.1,2.12,0,24,10,5,17,15,2,0,0,2,10,5,5,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Hankai,118,0,0,0,15:09,15.15,15.03,0,0.12,0,17,1,0,15,14,1,0,0,0,11,7,3,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Hartnell,134,0,0,0,15:25,15.42,13.84,0,1.58,0,17,2,1,16,12,4,0,0,1,4,3,NA,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Karmiris,129,0,0,0,17:48,17.8,14.43,3.17,0.2,0,17,4,3,13,15,-2,0,0,0,10,5,7,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Kolarik,130,0,1,1,15:38,15.63,11.11,1.97,2.55,2,19,4,1,12,8,4,0,1,0,15,3,9,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Lutz,153,1,0,1,16:14,16.23,13.58,2.65,0,0,17,5,3,21,7,14,0,0,0,9,5,8,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Marentette,122,0,0,0,00:25,0.42,0.42,0,0,12,2,0,0,1,1,0,0,0,0,0,0,NA,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,McCallum,129,0,0,0,20:12,20.2,15.2,2.72,2.28,0,23,3,1,14,18,-4,0,1,1,12,5,8,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,McMurray,138,1,0,1,11:07,11.12,8.49,2.63,0,0,16,4,4,10,5,5,2,0,0,11,5,8,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Minsky,143,1,1,2,15:14,15.23,13.4,0,1.83,2,20,4,2,11,11,0,1,1,0,19,8,10,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Novotny,143,0,2,2,22:11,22.18,15.25,3.28,3.65,0,22,7,2,21,11,10,0,0,1,12,6,6,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Perreault,133,0,0,0,20:17,20.28,16.6,3.18,0.5,0,22,6,1,17,13,4,0,0,0,13,8,1,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Roulston,119,0,0,0,11:48,11.8,9.38,2.42,0,0,12,1,0,9,8,1,1,0,0,10,3,10,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Strohack,129,0,0,0,21:43,21.72,14.37,0,7.35,0,23,2,0,19,10,9,1,0,0,9,5,1,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Xu,117,0,0,0,17:52,17.87,17.72,0,0.15,0,19,0,0,14,17,-3,0,0,1,5,3,NA,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-16,NORTH BAY BATTALION,Home,4,2,W,Young,131,0,1,1,20:23,20.38,14,3.08,3.3,0,23,2,1,15,14,1,1,1,1,12,7,7,Peterborough_Petes_-_North_Bay_Battalion._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Cameron,121,0,0,0,21:53,21.88,18.28,0.05,3.55,0,24,2,0,15,17,-2,1,2,2,13,6,46,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Carter,139,0,0,0,13:58,13.97,13.54,0,0.43,0,21,4,3,16,4,12,1,3,0,14,7,50,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Clarke,111,0,0,0,10:38,10.63,10.63,0,0,2,14,1,1,10,11,-1,2,1,0,9,6,67,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Dennis,166,2,2,4,16:57,16.95,11.35,4.68,0.92,0,20,5,4,11,12,-1,0,0,1,5,1,20,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Hartnell,118,0,0,0,16:34,16.57,16.57,0,0,2,21,3,2,12,11,1,0,0,0,10,3,30,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Karmiris,154,1,2,3,14:44,14.73,10.58,3.38,0.77,0,19,3,3,11,9,2,0,1,0,6,1,17,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Kolarik,135,0,1,1,18:10,18.17,12.67,4.68,0.82,0,19,1,0,6,9,-3,0,0,0,14,8,57,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Lutz,135,0,2,2,18:56,18.93,14.3,4.63,0,0,18,4,1,8,7,1,1,1,0,8,6,75,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,McCallum,136,0,1,1,15:34,15.57,13.14,2.1,0.33,2,17,5,3,15,11,4,1,1,1,11,8,73,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,McMurray,118,0,0,0,13:24,13.4,11.35,2.05,0,0,15,1,0,11,9,2,1,2,0,11,7,64,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Minsky,125,0,0,0,14:48,14.8,13.03,0,1.77,10,15,2,1,13,9,4,0,2,0,15,7,47,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Novotny,168,3,2,5,17:43,17.72,12.61,4.68,0.43,0,17,9,5,7,7,0,0,1,1,17,9,53,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Parish,114,0,0,0,10:23,10.38,10.38,0,0,0,13,6,3,7,9,-2,0,2,0,9,6,67,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Perreault,119,0,0,0,17:35,17.58,15.58,2,0,2,24,1,1,11,12,-1,1,1,3,5,1,20,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Roulston,123,0,0,0,16:05,16.08,14.03,2.05,0,12,16,2,1,15,9,6,0,0,0,14,9,64,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Strohack,119,0,0,0,22:27,22.45,18.9,0,3.55,0,25,6,2,15,20,-5,0,4,2,17,13,76,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Xu,137,0,0,0,16:04,16.07,15.64,0,0.43,0,20,3,2,17,8,9,1,1,0,4,2,50,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-18,BARRIE COLTS,Home,6,0,W,Young,131,0,0,0,16:18,16.3,13.17,2.05,1.08,10,17,4,2,15,5,10,0,0,0,11,5,45,Peterborough_Petes_-_Barrie_Colts._Match_report_(eng).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Cameron,112,0,0,0,19:35,19.58,11.81,1.07,6.7,0,20,1,0,10,10,0,1,0,0,10,7,3,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Carter,119,0,0,0,15:39,15.65,13,0,2.65,0,20,4,2,16,8,8,1,1,0,6,4,1,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Clarke,112,0,0,0,09:01,9.02,9.02,0,0,6,11,2,1,10,13,-3,1,1,1,9,4,5,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Cooper,99,0,0,0,20:18,20.3,13.4,3.13,3.77,0,20,5,1,14,13,1,0,0,0,7,2,2,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Hankai,110,0,0,0,16:33,16.55,13.53,0,3.02,0,19,1,1,13,15,-2,1,0,2,9,5,4,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Hartnell,124,0,0,0,12:39,12.65,12.65,0,0,0,12,4,2,17,12,5,0,1,1,4,3,NA,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Levac,127,0,0,0,17:01,17.02,12.89,2.48,1.65,2,21,0,0,10,11,-1,1,0,0,11,4,9,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Lutz,91,0,0,0,15:46,15.77,12.37,3.13,0.27,4,19,2,1,10,14,-4,0,2,1,7,1,4,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,McCallum,98,0,0,0,15:53,15.88,11.68,2.55,1.65,0,17,1,1,13,11,2,0,1,0,3,2,2,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,McMurray,109,0,0,0,14:26,14.43,10.88,1.3,2.25,2,15,3,2,12,12,0,0,0,1,15,7,7,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Minsky,116,0,0,0,14:38,14.63,14.4,0,0.23,0,13,5,3,15,17,-2,0,2,0,8,3,4,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Novotny,129,0,0,0,22:10,22.17,15.07,2.97,4.13,2,20,10,7,19,12,7,0,0,1,8,3,4,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Parish,116,0,0,0,10:23,10.38,8.58,0,1.8,10,14,1,1,7,8,-1,0,2,0,11,5,5,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Perreault,117,0,0,0,17:50,17.83,16.33,1.23,0.27,0,18,2,0,13,23,-10,0,0,1,11,9,3,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Roulston,118,0,0,0,15:35,15.58,14.51,1.07,0,0,15,2,1,16,15,1,1,1,1,8,4,4,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Strohack,122,0,0,0,17:12,17.2,10.48,0,6.72,0,19,4,3,8,7,1,0,1,1,6,4,1,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Xu,110,0,0,0,14:04,14.07,13.42,0,0.65,0,15,1,0,9,17,-8,0,2,0,9,5,5,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-24,OSHAWA GENERALS,Away,0,5,L,Young,127,0,0,0,18:00,18,12.32,1.45,4.23,0,20,2,2,8,10,-2,0,0,0,9,6,6,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Cameron,121,0,0,0,23:06,23.1,14.19,1.48,7.43,2,22,3,2,22,11,11,2,1,3,26,16,62,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Carter,132,0,2,2,17:01,17.02,14.01,0.18,2.83,0,22,4,1,23,12,11,1,1,1,6,4,67,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Cooper,122,0,1,1,17:10,17.17,13.25,2.32,1.6,0,18,4,2,17,8,9,0,0,0,13,6,46,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Hankai,121,0,0,0,20:50,20.83,16.95,0.18,3.7,0,24,5,1,24,11,13,0,0,0,16,13,81,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Hartnell,112,0,0,0,11:59,11.98,10.83,0,1.15,0,18,2,0,8,7,1,0,0,0,7,3,43,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Karmiris,123,0,1,1,14:05,14.08,11.89,1.47,0.72,0,17,4,0,17,6,11,1,0,0,9,7,78,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Kolarik,147,1,1,2,16:33,16.55,12.23,2.37,1.95,0,21,4,3,11,12,-1,0,0,1,13,6,46,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Levac,162,1,0,1,21:34,21.57,16.47,2.35,2.75,2,24,8,6,24,5,19,1,1,0,16,8,50,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Lutz,119,0,1,1,13:38,13.63,11.28,2.35,0,0,18,3,2,8,14,-6,0,2,2,9,6,67,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,McCallum,142,1,0,1,17:18,17.3,12.37,1.45,3.48,0,24,6,4,20,8,12,3,2,3,13,8,62,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,McMurray,116,0,0,0,08:25,8.42,7.36,0.18,0.88,0,12,2,1,10,9,1,0,0,0,13,8,62,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Minsky,145,0,1,1,15:18,15.3,15.12,0.18,0,2,15,8,3,25,11,14,1,1,0,11,7,64,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Novotny,139,1,0,1,20:03,20.05,14.01,2.32,3.72,0,26,4,2,12,13,-1,1,1,1,24,11,46,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Parish,117,0,0,0,08:13,8.22,7.67,0.18,0.37,2,12,2,1,11,7,4,3,0,1,7,5,71,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Perreault,125,0,0,0,13:27,13.45,11.68,1.5,0.27,10,17,1,1,7,7,0,0,0,0,14,10,71,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Strohack,118,0,0,0,15:42,15.7,10.05,0,5.65,31,16,2,0,18,11,7,2,3,1,13,4,31,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Xu,128,0,0,0,13:25,13.42,13.42,0,0,0,16,1,0,16,8,8,2,1,0,9,6,67,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-30,BRANTFORD BULLDOGS,Home,4,3,W,Young,140,0,1,1,18:07,18.12,12.93,1.47,3.72,2,23,5,3,21,5,16,0,2,3,28,16,57,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Cameron,130,0,0,0,26:30,26.5,11.89,4.83,9.78,0,22,4,2,17,6,11,2,2,0,12,3,4,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Carter,102,0,0,0,13:12,13.2,13.2,0,0,0,15,1,0,6,12,-6,1,0,0,12,8,NA,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Dennis,133,1,0,1,19:34,19.57,12.62,6.18,0.77,2,23,8,3,11,9,2,1,2,0,10,3,4,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Hankai,114,0,0,0,14:54,14.9,14.73,0,0.17,4,19,0,0,6,11,-5,3,2,0,6,4,1,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Hartnell,120,0,0,0,13:17,13.28,10.98,0.72,1.58,2,15,2,2,6,6,0,1,0,0,5,3,NA,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Karmiris,107,0,1,1,17:41,17.68,13.63,3.78,0.27,2,21,2,2,14,8,6,0,0,1,7,2,6,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Kolarik,109,0,0,0,19:26,19.43,8.53,7.92,2.98,0,21,3,3,8,6,2,0,0,1,11,4,8,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Levac,115,0,0,0,19:23,19.38,8.27,7.23,3.88,0,18,5,4,10,3,7,0,0,1,16,8,10,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Lutz,99,0,0,0,15:00,15,7.52,7.3,0.18,0,17,1,1,6,6,0,1,3,0,8,2,6,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,McCallum,128,0,0,0,21:06,21.1,14.85,3.98,2.27,12,22,2,2,15,10,5,1,2,0,11,4,6,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,McMurray,116,0,0,0,08:51,8.85,7.78,0.45,0.62,0,11,2,1,3,4,-1,2,0,0,4,2,2,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Minsky,124,0,0,0,12:56,12.93,11.06,1.87,0,0,14,3,2,8,5,3,2,1,0,6,4,5,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Novotny,112,0,0,0,21:34,21.57,9.55,7.92,4.1,2,24,12,5,10,9,1,2,1,0,10,5,5,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Parish,116,0,0,0,06:47,6.78,5.71,0.45,0.62,0,9,0,0,0,3,-3,0,0,0,4,3,NA,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Perreault,109,0,0,0,18:27,18.45,10.76,6.92,0.77,0,20,4,4,10,4,6,2,0,0,13,8,2,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Strohack,133,0,0,0,20:03,20.05,11.12,0.13,8.8,7,16,2,2,13,8,5,6,2,2,8,5,NA,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-10-31,KINGSTON FRONTENACS,Away,1,4,L,Young,118,0,0,0,18:42,18.7,8.65,4.43,5.62,0,19,3,1,11,4,7,1,1,0,16,8,11,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Cameron,111,0,0,0,26:14,26.23,19.48,3.15,3.6,0,29,3,2,18,16,2,2,0,1,11,8,73,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Carter,113,0,0,0,15:24,15.4,15.32,0.08,0,0,21,0,0,16,9,7,2,0,0,19,14,74,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Clarke,105,0,0,0,05:22,5.37,5.37,0,0,0,8,0,0,2,10,-8,0,0,1,6,3,50,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Dennis,132,1,3,4,23:23,23.38,16.66,6.3,0.42,0,21,11,8,23,16,7,0,1,0,11,7,64,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Hankai,120,0,1,1,17:52,17.87,15.85,0.3,1.72,0,19,0,0,23,12,11,0,1,2,15,8,53,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Hartnell,106,0,0,0,17:23,17.38,16.7,0,0.68,0,23,3,1,12,11,1,0,0,0,17,9,53,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Karmiris,130,1,0,1,17:48,17.8,14.2,3.6,0,0,19,7,7,22,13,9,0,0,0,19,10,53,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Kolarik,137,1,0,1,21:46,21.77,14.51,5.68,1.58,0,22,10,8,23,14,9,0,0,1,14,10,71,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Levac,124,0,1,1,24:20,24.33,16.7,6.08,1.55,0,22,3,1,17,11,6,0,1,0,16,7,44,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Lutz,119,0,0,0,15:41,15.68,11.16,4.52,0,0,14,12,3,12,6,6,0,0,0,13,7,54,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,McCallum,121,0,0,0,18:58,18.97,13.63,3.42,1.92,0,16,4,2,12,9,3,2,2,0,12,7,58,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,McMurray,110,0,0,0,07:15,7.25,7.25,0,0,0,11,2,2,3,9,-6,1,0,0,9,4,44,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Minsky,108,0,0,0,11:32,11.53,11.53,0,0,0,12,1,0,13,5,8,0,0,0,12,7,58,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Novotny,122,1,1,2,22:04,22.07,15.46,6.08,0.53,0,21,16,8,20,11,9,0,0,0,21,5,24,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Parish,109,0,0,0,05:46,5.77,5.77,0,0,0,9,0,0,2,6,-4,0,0,0,6,3,50,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Perreault,123,0,1,1,23:45,23.75,20.05,3.7,0,2,28,4,1,31,19,12,0,1,1,13,9,69,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Strohack,111,0,0,0,15:04,15.07,13.07,0,2,4,18,1,1,12,13,-1,0,1,0,10,8,80,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-02,NIAGARA ICEDOGS,Away,4,3,W,Young,115,0,0,0,21:41,21.68,15.29,4.37,2.02,0,21,8,6,16,10,6,0,0,0,30,11,37,Niagara_IceDogs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Cameron,123,0,0,0,15:47,15.78,12.08,0.78,2.92,19,21,2,0,7,9,-2,0,1,2,7,2,29,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Clarke,119,0,0,0,05:37,5.62,5.54,0.08,0,0,8,2,0,8,5,3,2,0,0,5,4,80,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Dennis,129,0,0,0,20:53,20.88,16.08,3.57,1.23,0,19,8,3,20,12,8,0,0,0,3,1,33,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Hankai,139,1,0,1,14:35,14.58,12.28,0,2.3,0,17,3,1,10,8,2,0,1,0,7,3,43,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Hartnell,144,0,1,1,19:38,19.63,17.43,0,2.2,0,20,2,2,29,13,16,1,0,1,10,5,50,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Karmiris,126,0,1,1,18:23,18.38,14.91,3.47,0,0,17,8,5,18,13,5,0,0,0,10,6,60,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Kolarik,124,0,0,0,20:30,20.5,15.68,2.9,1.92,0,20,4,4,22,14,8,0,1,1,22,10,45,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Levac,148,0,1,1,21:18,21.3,14.8,3.05,3.45,2,22,1,0,11,12,-1,0,4,1,26,14,54,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Lutz,122,0,0,0,13:22,13.37,11.44,1.93,0,0,12,5,2,11,7,4,0,2,0,6,4,67,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,McCallum,124,0,0,0,15:51,15.85,13.15,1.25,1.45,4,18,3,1,12,7,5,3,2,0,9,6,67,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,McMurray,142,1,0,1,06:04,6.07,4.92,0.58,0.57,0,9,1,1,6,6,0,0,2,1,8,4,50,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Minsky,123,0,0,0,11:26,11.43,11.35,0.08,0,0,13,2,1,14,5,9,1,0,0,13,5,38,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Novotny,163,1,0,1,21:41,21.68,15.99,3.42,2.27,2,21,5,5,12,12,0,2,3,1,25,10,40,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Parish,121,0,0,0,05:42,5.7,5.14,0.08,0.48,0,9,1,0,7,5,2,2,1,0,4,2,50,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Perreault,154,0,1,1,21:32,21.53,20.03,1.5,0,0,23,6,4,31,8,23,1,0,0,16,10,63,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Strohack,122,0,0,0,25:41,25.68,18.18,0.08,7.42,0,26,2,1,10,18,-8,2,2,0,13,6,46,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Xu,120,0,0,0,13:15,13.25,13.25,0,0,0,16,1,1,7,12,-5,2,1,0,10,8,80,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-06,WINDSOR SPITFIRES,Home,3,4,L,Young,147,0,0,0,20:10,20.17,14.89,1.8,3.48,0,22,4,1,11,10,1,1,1,1,18,11,61,Peterborough_Petes_-_Windsor_Spitfires._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Cameron,146,0,2,2,24:46,24.77,15.72,0.95,8.1,0,25,3,3,25,13,12,0,0,0,11,5,45,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Carter,117,0,0,0,12:38,12.63,12.63,0,0,0,16,1,0,20,7,13,0,0,1,9,5,56,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Clarke,124,0,1,1,06:39,6.65,6.65,0,0,17,9,3,1,14,3,11,1,0,0,12,5,42,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Dennis,123,0,0,0,19:56,19.93,13.27,3.43,3.23,0,18,12,4,21,9,12,0,0,0,6,3,50,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Hankai,112,0,0,0,21:35,21.58,19.23,0,2.35,0,23,0,0,18,14,4,0,0,1,17,7,41,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Karmiris,121,0,0,0,14:57,14.95,11.52,3.43,0,0,14,9,4,18,7,11,0,0,0,11,5,45,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Kolarik,141,0,1,1,19:03,19.05,10.59,3.43,5.03,0,21,5,4,18,5,13,0,0,0,17,7,41,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Levac,133,0,1,1,20:48,20.8,16.32,3.43,1.05,0,18,6,6,25,16,9,0,4,2,21,12,57,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Lutz,118,0,0,0,11:42,11.7,10.65,0.93,0.12,2,14,3,2,14,6,8,0,1,0,12,2,17,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,McCallum,138,1,0,1,18:07,18.12,15.37,0.95,1.8,0,23,3,2,21,17,4,3,0,2,11,2,18,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,McMurray,116,0,0,0,12:44,12.73,11.11,0,1.62,0,15,2,1,11,10,1,1,1,0,17,9,53,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Minsky,127,1,0,1,10:19,10.32,10.32,0,0,2,13,5,2,14,7,7,0,1,0,9,6,67,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Novotny,130,1,0,1,21:15,21.25,15.02,3.45,2.78,2,22,9,3,20,8,12,0,0,0,16,5,31,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Parish,113,0,1,1,08:12,8.2,8.13,0,0.07,0,13,3,2,11,5,6,0,1,0,5,3,60,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Perreault,115,0,0,0,20:33,20.55,17.82,0.95,1.78,2,25,4,2,19,14,5,0,1,1,17,10,59,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Strohack,138,0,0,0,22:40,22.67,15.2,0,7.47,2,25,3,1,27,13,14,1,0,0,12,8,67,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Xu,127,0,0,0,13:21,13.35,13.35,0,0,0,17,4,3,22,7,15,0,0,2,12,5,42,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-09,NIAGARA ICEDOGS,Home,3,2,W,Young,125,0,0,0,16:10,16.17,11.64,0.95,3.58,0,20,4,3,14,9,5,0,1,1,15,6,40,Peterborough_Petes_-_Niagara_IceDogs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Cameron,141,0,1,1,24:22,24.37,19.82,0,4.55,0,25,6,2,25,19,6,0,0,0,20,10,50,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Carter,126,0,0,0,11:58,11.97,11.97,0,0,0,18,2,2,15,11,4,0,1,0,13,8,62,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Clarke,118,0,0,0,12:19,12.32,12.32,0,0,0,16,2,1,12,10,2,2,1,0,12,5,42,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Dennis,161,1,1,2,14:47,14.78,11.4,0.9,2.48,0,17,4,2,12,8,4,0,0,0,8,2,25,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Hankai,131,0,0,0,15:14,15.23,14.03,0,1.2,2,22,1,0,15,12,3,1,0,0,8,5,63,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Hartnell,152,0,1,1,20:44,20.73,17.7,0,3.03,0,26,2,2,21,12,9,0,2,0,17,11,65,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Karmiris,156,1,2,3,09:54,9.9,9,0.9,0,0,14,2,2,9,8,1,0,0,2,6,2,33,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Kolarik,151,0,2,2,15:15,15.25,12.23,0.9,2.12,0,18,5,5,15,10,5,0,0,0,11,7,64,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Levac,187,2,1,3,18:10,18.17,15.3,0.9,1.97,0,18,4,3,27,14,13,0,2,0,17,8,47,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Lutz,153,1,0,1,09:37,9.62,9.62,0,0,0,12,4,2,10,8,2,0,0,0,7,3,43,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,McCallum,164,1,0,1,15:42,15.7,14.65,0,1.05,4,19,5,2,26,15,11,3,1,0,11,4,36,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,McMurray,156,1,0,1,14:15,14.25,13.07,0,1.18,0,16,3,1,14,10,4,1,0,0,15,5,33,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Minsky,122,0,0,0,14:12,14.2,13.88,0,0.32,0,16,3,3,13,10,3,0,1,1,16,7,44,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Novotny,177,0,2,2,18:55,18.92,15.05,0.9,2.97,0,20,13,8,26,15,11,1,1,0,22,15,68,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Parish,120,0,0,0,13:35,13.58,13.25,0,0.33,2,17,3,1,11,10,1,0,0,1,12,7,58,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Perreault,146,0,0,0,20:45,20.75,17.07,0,3.68,0,24,2,1,24,11,13,1,0,1,13,10,77,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Strohack,143,0,1,1,25:32,25.53,21.76,0,3.77,2,24,6,2,26,21,5,0,1,4,16,9,56,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-13,KINGSTON FRONTENACS,Home,7,2,W,Young,137,0,0,0,15:27,15.45,12.85,0,2.6,0,19,3,2,14,11,3,0,1,0,16,8,50,Peterborough_Petes_-_Kingston_Frontenacs._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Cameron,152,1,1,2,19:06,19.1,16.14,0.33,2.63,4,27,4,2,22,17,5,0,0,0,7,4,57,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Carter,130,0,0,0,16:53,16.88,16.88,0,0,0,18,1,1,19,12,7,0,0,0,11,8,73,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Clarke,122,0,0,0,03:02,3.03,3.03,0,0,25,4,0,0,2,0,2,1,0,0,2,1,50,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Dennis,130,0,1,1,17:46,17.77,13.5,1.67,2.6,0,19,3,1,15,11,4,0,0,0,8,5,63,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Hankai,138,0,2,2,17:29,17.48,17.46,0,0.02,0,18,4,2,18,13,5,0,1,1,9,5,56,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Hartnell,125,0,0,0,20:15,20.25,18.52,0,1.73,0,24,4,2,19,15,4,1,1,0,15,5,33,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Karmiris,153,1,1,2,15:13,15.22,13.55,1.67,0,0,15,3,2,12,12,0,0,0,1,8,5,63,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Kolarik,132,0,0,0,19:16,19.27,16.55,1.67,1.05,0,21,4,2,22,11,11,0,1,0,15,4,27,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Levac,155,2,0,2,17:56,17.93,15.76,1.37,0.8,0,20,3,3,15,16,-1,0,0,0,14,10,71,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Lutz,131,0,2,2,14:58,14.97,14.34,0.63,0,2,17,3,2,13,13,0,0,0,2,9,1,11,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,McCallum,111,0,1,1,17:25,17.42,14.64,0.33,2.45,0,20,2,2,15,17,-2,2,0,1,12,5,42,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,McMurray,151,1,1,2,13:55,13.92,13.8,0,0.12,0,16,6,6,23,11,12,0,0,0,9,6,67,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Minsky,144,1,0,1,08:57,8.95,8.82,0,0.13,0,12,5,4,11,8,3,2,1,0,17,8,47,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Novotny,118,0,0,0,20:10,20.17,16.68,1.67,1.82,0,21,5,3,16,16,0,0,0,0,16,3,19,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Parish,125,0,0,0,07:00,7,7,0,0,17,10,3,1,9,5,4,1,1,1,6,4,67,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Perreault,119,0,0,0,21:03,21.05,17.42,0.33,3.3,0,25,3,2,19,13,6,0,1,3,13,8,62,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Strohack,135,0,1,1,22:45,22.75,18.12,0,4.63,0,23,3,1,22,19,3,1,2,1,7,5,71,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-14,OSHAWA GENERALS,Away,6,4,W,Young,126,0,1,1,18:42,18.7,15.07,0.33,3.3,0,22,5,5,22,11,11,0,1,0,16,9,56,Oshawa_Generals_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Cameron,158,1,0,1,19:30,19.5,14.2,0.13,5.17,0,20,2,1,10,9,1,0,1,2,9,7,78,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Carter,130,0,0,0,16:44,16.73,16.73,0,0,0,16,5,3,15,6,9,0,0,0,10,7,70,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Dennis,156,1,1,2,18:12,18.2,16,0.68,1.52,0,21,4,3,12,10,2,0,0,0,6,1,17,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Hankai,155,1,0,1,18:31,18.52,17.84,0,0.68,0,19,3,2,19,5,14,0,1,1,12,5,42,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Hartnell,122,0,0,0,12:30,12.5,10.67,0,1.83,2,19,2,1,9,7,2,0,0,2,13,6,46,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Karmiris,138,0,0,0,16:49,16.82,15.24,0.68,0.9,0,19,2,2,8,10,-2,0,0,2,18,6,33,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Kolarik,153,1,0,1,16:16,16.27,13.42,0.68,2.17,0,16,2,2,8,6,2,0,0,0,15,6,40,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Levac,163,1,2,3,14:33,14.55,12.97,0.68,0.9,2,18,3,2,20,7,13,0,0,1,15,7,47,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Lutz,149,0,2,2,16:25,16.42,16.29,0.13,0,0,17,2,1,9,8,1,0,0,0,14,7,50,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,McCallum,151,0,3,3,13:36,13.6,12.85,0.13,0.62,2,18,1,1,23,5,18,3,0,0,9,2,22,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,McMurray,157,1,0,1,15:19,15.32,14.5,0,0.82,0,14,5,5,12,11,1,2,2,0,20,9,45,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Minsky,130,0,1,1,13:09,13.15,12.83,0,0.32,0,12,2,0,12,9,3,0,1,0,12,6,50,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Novotny,191,2,0,2,20:47,20.78,17.37,0.68,2.73,0,25,12,8,26,5,21,0,1,1,16,7,44,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Parish,133,0,1,1,09:21,9.35,9.03,0,0.32,5,11,3,2,8,5,3,1,1,0,13,7,54,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Perreault,128,0,0,0,18:37,18.62,15.77,0.13,2.72,2,25,2,1,18,13,5,0,1,0,11,5,45,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Strohack,150,0,0,0,17:53,17.88,14.05,0,3.83,2,20,1,0,15,4,11,0,1,1,15,11,73,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Xu,142,0,2,2,15:15,15.25,15.23,0,0.02,0,15,0,0,14,10,4,3,1,0,5,2,40,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-16,BRAMPTON STEELHEADS,Away,8,1,W,Young,135,0,0,0,17:22,17.37,14.07,0.13,3.17,0,17,3,1,12,5,7,1,2,0,18,9,50,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng) (1).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Cameron,138,0,0,0,21:28,21.47,15.08,2.82,3.57,0,22,7,2,20,8,12,1,0,3,11,6,55,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Clarke,125,0,0,0,10:31,10.52,10.09,0.43,0,5,13,5,2,9,7,2,1,1,1,8,2,25,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Dennis,157,1,0,1,17:01,17.02,13.49,2.83,0.7,0,17,4,2,15,9,6,0,1,1,8,2,25,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Hankai,144,0,0,0,19:46,19.77,18.05,0,1.72,0,19,0,0,21,10,11,0,3,0,14,8,57,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Hartnell,136,0,0,0,18:50,18.83,16.27,0.38,2.18,0,22,4,1,15,13,2,0,2,0,7,1,14,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Karmiris,134,0,0,0,16:25,16.42,13.19,2.98,0.25,0,19,3,2,13,8,5,0,0,1,14,6,43,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Kolarik,140,0,1,1,16:33,16.55,11.83,2.7,2.02,0,17,8,6,17,7,10,1,2,0,18,9,50,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Levac,139,0,1,1,15:54,15.9,11.55,2.75,1.6,0,17,1,1,15,6,9,1,3,0,12,6,50,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Lutz,144,0,1,1,16:53,16.88,13.76,3.12,0,0,16,3,0,14,8,6,2,0,0,18,9,50,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,McCallum,143,0,1,1,15:51,15.85,11.99,2.88,0.98,5,17,3,1,17,6,11,2,1,0,13,5,38,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,McMurray,140,1,0,1,13:55,13.92,13.12,0.38,0.42,0,16,4,2,14,10,4,0,2,0,18,11,61,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Minsky,130,0,0,0,11:35,11.58,11.13,0.45,0,22,14,1,1,8,9,-1,2,0,2,14,6,43,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Novotny,162,1,0,1,19:05,19.08,14.54,3.07,1.47,0,20,9,8,21,5,16,2,2,2,22,16,73,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Parish,135,0,0,0,07:46,7.77,7.77,0,0,45,10,1,1,8,6,2,0,0,0,6,4,67,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Perreault,171,1,0,1,23:21,23.35,18.56,3.47,1.32,0,24,3,2,18,10,8,0,0,0,16,12,75,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Strohack,130,0,0,0,12:43,12.72,11.74,0,0.98,25,14,5,2,20,5,15,2,2,0,9,2,22,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Xu,133,0,0,0,17:46,17.77,17.74,0.03,0,0,19,1,0,18,12,6,1,4,1,15,11,73,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-19,BRANTFORD BULLDOGS,Home,4,0,W,Young,140,0,1,1,17:38,17.63,12.06,3.22,2.35,0,17,5,3,15,6,9,1,0,0,19,5,26,Peterborough_Petes_-_Brantford_Bulldogs._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Cameron,121,0,0,0,23:15,23.25,13.07,4.5,5.68,0,23,7,1,16,10,6,1,1,1,11,7,64,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Carter,120,0,0,0,05:04,5.07,4.89,0,0.18,0,9,1,0,4,5,-1,0,2,0,1,0,0,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Dennis,154,1,1,2,19:42,19.7,13.75,3.72,2.23,0,18,7,3,21,6,15,0,1,0,5,0,0,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Hankai,129,0,0,0,13:11,13.18,13,0,0.18,0,16,4,1,18,11,7,0,0,1,8,7,88,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Hartnell,132,0,1,1,13:28,13.47,12.3,0,1.17,0,16,1,1,10,10,0,1,0,1,5,2,40,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Karmiris,135,0,1,1,15:12,15.2,11.38,3.82,0,0,16,4,2,18,5,13,0,1,0,5,2,40,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Kolarik,147,0,1,1,19:00,19,12.05,3.75,3.2,0,17,4,1,22,9,13,0,0,0,11,5,45,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Levac,102,0,0,0,18:19,18.32,13.92,3.3,1.1,0,18,4,4,25,13,12,1,0,1,4,3,75,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Lutz,147,1,1,2,16:09,16.15,11.97,3.85,0.33,0,18,6,3,19,9,10,0,3,0,8,2,25,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,McCallum,113,1,0,1,18:36,18.6,12.28,3.87,2.45,6,25,5,3,22,19,3,0,0,0,6,4,67,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,McMurray,123,0,0,0,15:30,15.5,14.93,0,0.57,0,17,2,1,16,14,2,1,2,2,13,9,69,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Minsky,116,0,0,0,08:13,8.22,8.22,0,0,2,13,1,1,7,9,-2,1,0,0,4,1,25,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Novotny,121,1,0,1,18:50,18.83,13.81,3.27,1.75,4,21,5,4,19,12,7,0,0,0,13,7,54,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Parish,126,0,0,0,08:19,8.32,8.32,0,0,4,14,3,2,4,6,-2,0,1,1,3,1,33,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Perreault,125,0,1,1,21:05,21.08,15.98,3.93,1.17,0,23,4,3,15,17,-2,0,0,2,15,10,67,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Strohack,119,0,0,0,19:45,19.75,14.07,0,5.68,0,20,4,1,18,9,9,1,2,1,5,4,80,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Xu,118,0,0,0,12:04,12.07,12.07,0,0,0,15,6,4,23,12,11,3,0,0,11,7,64,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-22,WINDSOR SPITFIRES,Away,4,6,L,Young,149,0,2,2,23:08,23.13,13.28,4.4,5.45,0,22,11,6,23,9,14,0,1,1,8,4,50,Windsor_Spitfires_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Cameron,147,0,1,1,19:32,19.53,16.98,1.17,1.38,0,18,3,1,19,23,-4,0,0,2,9,3,2,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Dennis,138,0,0,0,21:27,21.45,13.97,6.88,0.6,0,19,9,4,15,13,2,0,0,0,15,8,6,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Hankai,130,0,1,1,17:50,17.83,17.83,0,0,10,17,2,0,14,17,-3,0,1,2,11,5,1,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Hartnell,138,0,0,0,16:32,16.53,15.93,0.03,0.57,0,18,1,1,18,12,6,2,0,1,12,6,2,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Karmiris,138,0,0,0,21:06,21.1,14.17,6.93,0,0,18,3,2,16,13,3,0,0,0,11,6,7,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Kolarik,166,1,0,1,21:54,21.9,13.66,7.02,1.22,0,23,6,3,19,16,3,0,0,1,10,2,6,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Levac,142,0,1,1,18:01,18.02,12.8,5,0.22,5,17,1,1,8,16,-8,1,2,1,13,9,4,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Lutz,163,1,1,2,17:31,17.52,16.64,0.88,0,0,19,6,4,13,16,-3,0,0,2,14,9,3,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,McCallum,159,2,0,2,12:31,12.52,11.57,0.95,0,0,12,2,2,6,17,-11,0,0,0,7,1,1,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,McMurray,144,0,1,1,15:25,15.42,13.07,1.73,0.62,0,18,3,1,19,12,7,0,2,0,14,6,6,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Minsky,138,0,0,0,10:30,10.5,10.5,0,0,0,13,4,3,11,5,6,0,4,0,10,5,3,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Novotny,167,1,0,1,25:41,25.68,18.15,6.68,0.85,0,23,8,3,15,17,-2,1,3,3,17,9,10,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Parish,134,0,0,0,13:11,13.18,13.18,0,0,0,15,4,3,12,12,0,0,1,0,6,2,3,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Perreault,133,0,0,0,16:18,16.3,15.3,1,0,2,19,5,3,16,13,3,0,0,1,10,3,NA,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Strohack,144,0,0,0,16:55,16.92,15.49,0,1.43,0,17,6,4,19,18,1,1,0,1,13,8,NA,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Xu,134,0,1,1,18:47,18.78,18.21,0,0.57,0,17,0,0,11,18,-7,2,1,2,13,6,1,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-23,LONDON KNIGHTS,Away,5,0,W,Young,135,0,1,1,15:27,15.45,13.75,1.15,0.55,0,19,3,2,15,17,-2,0,0,0,12,5,7,London_Knights_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Cameron,148,0,0,0,24:36,24.6,20.12,1.08,3.4,2,27,3,3,26,19,7,0,0,1,23,14,61,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Carter,126,0,0,0,13:24,13.4,13.33,0.07,0,0,16,3,1,8,21,-13,1,0,1,8,3,38,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Clarke,132,0,1,1,11:20,11.33,11.26,0.07,0,5,15,1,0,10,19,-9,0,0,0,10,8,80,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Dennis,132,0,1,1,14:17,14.28,11.31,1.2,1.77,0,17,5,5,16,16,0,0,0,0,11,7,64,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Hankai,151,0,0,0,21:09,21.15,20.53,0.25,0.37,0,26,6,2,29,19,10,0,0,1,16,14,88,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Hartnell,148,0,2,2,21:29,21.48,19.18,0.38,1.92,0,31,1,0,19,24,-5,0,0,0,17,10,59,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Karmiris,135,1,0,1,12:50,12.83,11.63,1.2,0,0,16,5,4,16,17,-1,0,1,4,14,10,71,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Kolarik,142,1,1,2,16:10,16.17,13.7,1.22,1.25,2,18,1,1,9,19,-10,1,0,1,15,6,40,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Levac,164,1,1,2,17:15,17.25,15.39,1.33,0.53,0,18,5,3,20,10,10,0,2,0,20,11,55,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Lutz,129,0,0,0,14:15,14.25,12.25,2,0,27,18,3,2,15,16,-1,0,1,0,10,4,40,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,McCallum,172,1,1,2,17:17,17.28,15.04,2.12,0.12,32,19,4,3,23,12,11,0,1,2,16,10,63,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,McMurray,143,0,1,1,13:49,13.82,13.02,0.8,0,32,14,4,3,7,18,-11,0,0,0,15,7,47,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Minsky,134,0,1,1,13:04,13.07,12.85,0.22,0,0,16,2,1,11,18,-7,0,0,1,22,16,73,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Novotny,161,1,0,1,17:48,17.8,15.32,1.33,1.15,0,18,11,6,21,11,10,0,1,0,13,8,62,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Parish,128,0,0,0,12:23,12.38,12.31,0.07,0,16,15,0,0,9,17,-8,0,1,0,13,5,38,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Perreault,130,0,0,0,20:40,20.67,17.17,1.75,1.75,0,27,1,0,18,24,-6,0,0,1,24,13,54,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Xu,123,0,0,0,14:38,14.63,14.56,0.07,0,0,17,0,0,10,21,-11,0,0,2,12,4,33,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-27,GUELPH STORM,Home,6,3,W,Young,160,1,1,2,17:24,17.4,12.8,1.85,2.75,0,17,3,1,8,19,-11,0,0,1,18,8,44,Peterborough_Petes_-_Guelph_Storm._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Adduono,115,0,1,1,11:39,11.65,10.37,1.28,0,0,15,1,0,13,12,1,0,0,0,19,5,26,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Brooks,109,0,0,0,08:19,8.32,8.32,0,0,0,11,1,1,3,9,-6,1,1,1,8,4,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Carter,117,0,0,0,16:03,16.05,16.05,0,0,0,19,4,3,11,13,-2,1,0,1,11,3,27,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Dennis,121,0,0,0,20:12,20.2,14.77,5.43,0,0,21,9,5,17,17,0,0,0,0,9,2,22,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Hankai,125,0,0,0,24:32,24.53,21.86,2.67,0,0,26,4,2,20,21,-1,0,0,0,19,7,37,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Hartnell,108,0,0,0,20:08,20.13,18.63,0,1.5,0,26,4,0,15,18,-3,1,2,1,14,6,43,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Karmiris,135,1,0,1,19:19,19.32,13.89,5.43,0,0,21,5,4,16,17,-1,0,0,1,13,6,46,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Kolarik,145,0,2,2,20:36,20.6,14.42,5.33,0.85,0,22,3,1,11,8,3,0,2,0,11,7,64,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Levac,138,1,0,1,21:16,21.27,16.57,4.05,0.65,2,25,2,1,13,13,0,2,0,0,18,8,44,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,McMurray,139,1,0,1,20:29,20.48,17.8,2.68,0,0,22,5,3,21,14,7,1,0,1,20,10,50,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Minsky,116,0,1,1,18:26,18.43,15.86,2.57,0,2,22,1,1,10,18,-8,1,1,0,30,12,40,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Novotny,123,0,0,0,18:29,18.48,13.15,5.33,0,2,23,4,1,8,9,-1,0,1,0,14,8,57,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Perreault,102,0,0,0,28:37,28.62,24.55,2.57,1.5,0,31,5,2,26,24,2,2,0,1,26,14,54,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Quinn,111,0,0,0,09:18,9.3,9.3,0,0,0,12,2,2,8,12,-4,2,0,0,17,9,53,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Xu,101,0,0,0,19:40,19.67,19.67,0,0,0,19,2,1,15,20,-5,1,2,2,17,9,53,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-11-28,KINGSTON FRONTENACS,Away,3,7,L,Young,125,0,1,1,21:26,21.43,17.28,2.65,1.5,0,22,3,1,18,15,3,0,3,0,24,11,46,Kingston_Frontenacs_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Adduono,116,0,0,0,10:09,10.15,10.15,0,0,0,14,1,1,12,8,4,0,1,0,7,5,71,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Cameron,120,0,0,0,22:32,22.53,21.53,0.62,0.38,0,26,2,1,16,32,-16,2,0,4,11,3,27,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Carter,104,0,0,0,11:43,11.72,11.72,0,0,0,19,1,1,8,9,-1,0,1,0,5,2,40,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Dennis,123,0,0,0,18:35,18.58,17.2,1.38,0,0,20,9,7,15,23,-8,0,2,0,9,6,67,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Hankai,124,0,0,0,23:18,23.3,23.3,0,0,0,27,1,0,17,29,-12,2,0,2,17,11,65,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Hartnell,157,1,0,1,22:14,22.23,21.85,0,0.38,0,30,4,2,28,16,12,1,2,0,12,7,58,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Karmiris,123,0,0,0,21:15,21.25,19.87,1.38,0,0,21,2,2,15,25,-10,0,1,1,5,3,60,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Levac,130,0,0,0,20:47,20.78,19.4,1.38,0,2,22,4,3,17,21,-4,3,2,1,7,4,57,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,McMurray,114,0,0,0,19:45,19.75,18.75,0.62,0.38,0,21,5,4,17,23,-6,0,1,0,12,8,67,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Minsky,105,0,0,0,14:30,14.5,13.88,0.62,0,0,18,5,4,18,11,7,2,0,0,6,0,0,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Novotny,150,0,1,1,19:23,19.38,18,1.38,0,0,20,11,8,16,20,-4,0,0,0,16,7,44,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Perreault,129,0,0,0,24:55,24.92,24.3,0.62,0,0,28,6,5,31,20,11,0,1,1,18,7,39,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Quinn,132,0,0,0,13:31,13.52,13.52,0,0,0,18,1,1,11,10,1,3,1,1,10,4,40,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Raynor,120,0,0,0,07:47,7.78,7.78,0,0,0,9,0,0,6,3,3,1,0,0,6,0,0,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Roulston,117,0,0,0,17:29,17.48,16.86,0.62,0,0,18,2,2,13,17,-4,1,0,1,9,3,33,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Xu,107,0,0,0,12:33,12.55,12.55,0,0,0,18,3,3,10,10,0,0,0,2,14,5,36,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-04,FLINT FIREBIRDS,Home,1,5,L,Young,127,0,0,0,20:00,20,18.24,1.38,0.38,0,23,7,4,25,14,11,0,0,1,18,8,44,Peterborough_Petes_-_Flint_Firebirds._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Cameron,156,1,0,1,27:07,27.12,23.02,0.88,3.22,0,23,10,6,35,23,12,3,5,2,28,15,54,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Carter,122,0,0,0,12:41,12.68,12.68,0,0,0,17,2,2,9,12,-3,0,2,1,13,7,54,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Clarke,102,0,0,0,09:55,9.92,9.92,0,0,0,11,3,1,4,13,-9,7,3,2,2,2,100,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Dennis,122,0,0,0,18:16,18.27,14.44,3.35,0.48,0,17,8,5,20,20,0,1,1,1,6,1,17,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Hankai,145,0,1,1,23:34,23.57,20.35,0,3.22,0,23,2,1,34,18,16,1,3,3,12,5,42,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Hartnell,140,1,0,1,16:02,16.03,14.68,0,1.35,0,21,1,1,17,14,3,0,2,0,17,11,65,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Karmiris,129,1,0,1,17:07,17.12,12.56,3.88,0.68,0,19,5,3,16,13,3,0,1,0,9,5,56,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Levac,162,0,3,3,23:09,23.15,17.59,3.53,2.03,0,20,3,1,28,9,19,1,3,0,16,7,44,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Lutz,116,0,0,0,16:08,16.13,13.47,1.28,1.38,2,17,6,4,18,16,2,2,0,0,13,4,31,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,McMurray,123,0,0,0,12:57,12.95,10.43,1.45,1.07,0,17,7,3,15,10,5,1,2,0,17,8,47,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Minsky,120,0,0,0,10:41,10.68,10.68,0,0,0,13,1,1,16,9,7,3,2,0,13,5,38,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Novotny,170,0,2,2,26:59,26.98,20.78,3.4,2.8,0,24,12,7,24,12,12,1,1,1,17,9,53,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Perreault,113,0,0,0,20:43,20.72,17.77,1.6,1.35,0,24,3,2,19,21,-2,2,2,0,24,10,42,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Quinn,139,0,0,0,16:13,16.22,15.34,0.88,0,0,16,5,2,21,8,13,4,2,0,13,5,38,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Roulston,101,0,0,0,13:13,13.22,11.9,1.32,0,2,13,0,0,4,18,-14,3,2,0,11,1,9,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Xu,108,0,0,0,12:32,12.53,12.53,0,0,0,16,0,0,6,12,-6,4,4,1,13,7,54,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-05,BRAMPTON STEELHEADS,Away,5,3,W,Young,156,2,0,2,18:10,18.17,14.82,2.67,0.68,2,18,7,5,14,22,-8,1,1,0,21,8,38,Brampton_Steelheads_-_Peterborough_Petes._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Cameron,113,0,0,0,26:01,26.02,20.15,0.27,5.6,2,28,6,3,29,24,5,0,1,3,11,5,45,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Carter,115,0,0,0,08:27,8.45,8.45,0,0,5,13,0,0,10,3,7,1,0,0,5,3,60,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Clarke,106,0,0,0,05:53,5.88,5.88,0,0,0,7,0,0,2,7,-5,0,0,0,4,3,75,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Dennis,113,0,1,1,17:52,17.87,15.06,2.28,0.53,0,17,9,6,16,15,1,0,0,2,3,0,0,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Hankai,111,0,0,0,25:02,25.03,20.41,0.05,4.57,0,26,3,1,29,24,5,0,0,2,16,3,19,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Hartnell,129,0,0,0,21:45,21.75,20.82,0,0.93,0,27,2,2,16,14,2,0,0,0,13,11,85,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Karmiris,110,0,1,1,18:24,18.4,14.6,2.28,1.52,0,18,2,1,17,13,4,0,0,1,12,5,42,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Levac,149,1,0,1,23:14,23.23,18.52,2.28,2.43,2,23,8,6,30,10,20,0,0,1,16,7,44,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,McCallum,120,0,1,1,17:02,17.03,16.48,0.27,0.28,4,21,4,1,22,10,12,4,0,0,5,2,40,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,McMurray,119,0,0,0,16:30,16.5,15,0.4,1.1,0,20,6,4,14,13,1,2,0,1,7,5,71,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Minsky,113,0,0,0,12:03,12.05,12.05,0,0,0,12,2,1,16,13,3,0,1,2,12,3,25,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Novotny,145,0,1,1,21:55,21.92,18.9,2.15,0.87,2,24,11,7,30,11,19,0,1,0,20,8,40,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Parish,112,0,0,0,09:15,9.25,7.28,0,1.97,0,12,1,1,6,8,-2,0,0,1,11,6,55,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Perreault,123,1,0,1,24:57,24.95,22.77,0.2,1.98,0,31,5,3,22,17,5,0,0,0,19,13,68,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Roulston,108,0,0,0,13:06,13.1,12.83,0.27,0,2,15,3,1,13,15,-2,1,1,0,2,1,50,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Xu,117,0,0,0,11:03,11.05,11.05,0,0,0,15,3,1,15,2,13,0,1,0,3,3,100,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
+2026-12-11,OSHAWA GENERALS,Home,2,1,W,Young,118,0,0,0,20:50,20.83,16.18,2.28,2.37,0,23,5,3,17,10,7,0,1,1,17,7,41,Peterborough_Petes_-_Oshawa_Generals._Match_report_(eng).pdf
