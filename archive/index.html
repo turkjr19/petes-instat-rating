@@ -1,0 +1,1442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peterborough Petes | Player Performance Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+<style>
+:root {
+    --maroon: #6F263D;
+    --white: #FFFFFF;
+    --background: #f3f4f6;
+    --panel: #ffffff;
+    --text: #252525;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+header {
+    background: var(--maroon);
+    color: var(--white);
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+header img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 27px;
+}
+
+header p {
+    margin: 7px 0 0;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 22px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.controls label {
+    font-weight: bold;
+    color: var(--maroon);
+}
+
+select {
+    padding: 10px 14px;
+    min-width: 230px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+.panel {
+    background: var(--panel);
+    border-radius: 9px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+    width: 100%;
+}
+
+.panel h2 {
+    color: var(--maroon);
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.metric {
+    background: white;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--maroon);
+    border-radius: 8px;
+    padding: 15px;
+    min-height: 88px;
+}
+
+.metric .label {
+    font-size: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.metric .value {
+    font-size: 25px;
+    color: var(--maroon);
+    font-weight: bold;
+}
+
+.status {
+    padding: 13px 16px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.status.error {
+    background: #fce8e8;
+    color: #8b1e1e;
+    border: 1px solid #e7baba;
+}
+
+.status.info {
+    background: #f5e9ed;
+    color: var(--maroon);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: var(--maroon);
+    color: white;
+    padding: 10px 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+td {
+    padding: 9px 8px;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+}
+
+tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* Every chart now occupies the full available width */
+.chart-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.chart-container.main-chart {
+    height: 480px;
+}
+
+/* Tablet layout: laptop styling remains unchanged above 850px. */
+@media (max-width: 850px) {
+    .container {
+        padding: 16px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .chart-container {
+        height: 340px;
+    }
+
+    .chart-container.main-chart {
+        height: 390px;
+    }
+}
+
+/* Phone layout: compact summary, controls and charts without changing desktop. */
+@media (max-width: 600px) {
+    header {
+        padding: 12px 14px;
+        gap: 12px;
+    }
+
+    header img {
+        width: 56px;
+        height: 56px;
+        flex: 0 0 56px;
+        padding: 3px;
+    }
+
+    header h1 {
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    header p {
+        margin-top: 4px;
+        font-size: 11px;
+        line-height: 1.3;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .controls {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 7px;
+        margin-bottom: 12px;
+    }
+
+    .controls label {
+        font-size: 13px;
+    }
+
+    select {
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+        padding: 10px 12px;
+        font-size: 16px;
+    }
+
+    .status {
+        padding: 10px 12px;
+        margin-bottom: 12px;
+        font-size: 12px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .metric {
+        min-height: 76px;
+        padding: 10px;
+        border-top-width: 3px;
+    }
+
+    .metric .label {
+        font-size: 10px;
+        line-height: 1.25;
+        margin-bottom: 6px;
+    }
+
+    .metric .value {
+        font-size: clamp(18px, 5vw, 22px);
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+    }
+
+    .panel {
+        padding: 12px;
+        margin-bottom: 12px;
+        border-radius: 8px;
+    }
+
+    .panel h2 {
+        font-size: 15px;
+        line-height: 1.25;
+        margin-bottom: 10px;
+    }
+
+    .chart-grid {
+        gap: 12px;
+    }
+
+    .chart-container {
+        height: 285px;
+    }
+
+    .chart-container.main-chart {
+        height: 330px;
+    }
+
+    .table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+    }
+
+    table {
+        min-width: 720px;
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 8px 7px;
+    }
+}
+
+@media (max-width: 380px) {
+    header img {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+
+    header h1 {
+        font-size: 16px;
+    }
+
+    header p {
+        font-size: 10px;
+    }
+
+    .metric {
+        padding: 8px;
+        min-height: 70px;
+    }
+
+    .metric .label {
+        font-size: 9px;
+    }
+
+    .metric .value {
+        font-size: 18px;
+    }
+
+    .chart-container {
+        height: 265px;
+    }
+
+    .chart-container.main-chart {
+        height: 305px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="petes_logo.jpeg"
+         alt="Peterborough Petes logo"
+         onerror="this.style.display='none'">
+
+    <div>
+        <h1>Player Performance Dashboard</h1>
+        <p>Peterborough Petes | InStat Performance Analysis</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <div id="status" class="status info">
+        Loading player performance data...
+    </div>
+
+    <div class="controls">
+        <label for="playerSelect">Select Player:</label>
+        <select id="playerSelect" disabled>
+            <option>Loading players...</option>
+        </select>
+    </div>
+
+    <!-- PLAYER SUMMARY -->
+
+    <section class="metrics">
+
+        <div class="metric">
+            <div class="label">Games Played</div>
+            <div class="value" id="gamesPlayed">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Average InStat</div>
+            <div class="value" id="avgInstat">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Average TOI</div>
+            <div class="value" id="avgToi">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Last 5 Games InStat</div>
+            <div class="value" id="last5Instat">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Goals</div>
+            <div class="value" id="totalGoals">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Assists</div>
+            <div class="value" id="totalAssists">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Points</div>
+            <div class="value" id="totalPoints">-</div>
+        </div>
+
+        <div class="metric">
+            <div class="label">Last 5 Games TOI</div>
+            <div class="value" id="last5Toi">-</div>
+        </div>
+
+    </section>
+
+    <!-- RECENT GAMES -->
+
+    <section class="panel">
+        <h2>Recent Game Performance</h2>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Opponent</th>
+                        <th>Location</th>
+                        <th>Score</th>
+                        <th>Result</th>
+                        <th>InStat</th>
+                        <th>TOI</th>
+                        <th>Goals</th>
+                        <th>Assists</th>
+                        <th>Points</th>
+                    </tr>
+                </thead>
+
+                <tbody id="recentGames"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- FULL WIDTH CHARTS -->
+
+    <div class="chart-grid">
+
+        <section class="panel">
+            <h2>InStat Index Per Game &amp; EMA Trend</h2>
+            <div class="chart-container main-chart">
+                <canvas id="instatChart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Corsi Performance Per Game</h2>
+            <div class="chart-container">
+                <canvas id="corsiChart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Shots Per Game</h2>
+            <div class="chart-container">
+                <canvas id="shotsChart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Time on Ice Per Game</h2>
+            <div class="chart-container">
+                <canvas id="toiChart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Puck Battles Per Game</h2>
+            <div class="chart-container">
+                <canvas id="battlesChart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Home vs Away Performance</h2>
+            <div class="chart-container">
+                <canvas id="homeAwayChart"></canvas>
+            </div>
+        </section>
+
+    </div>
+
+</main>
+
+<script>
+"use strict";
+
+// --------------------------------------------------
+// DATA LOCATION
+// --------------------------------------------------
+
+const DATA_URL = "Data/petes_player_game_stats.csv";
+
+// --------------------------------------------------
+// GLOBAL VARIABLES
+// --------------------------------------------------
+
+let allData = [];
+let charts = {};
+
+// --------------------------------------------------
+// HELPERS
+// --------------------------------------------------
+
+function number(value) {
+    if (value === null || value === undefined || value === "") {
+        return 0;
+    }
+
+    const result = Number(String(value).replace("%", "").trim());
+
+    return Number.isFinite(result) ? result : 0;
+}
+
+function average(values) {
+    const valid = values.map(number);
+
+    if (!valid.length) return 0;
+
+    return valid.reduce((a, b) => a + b, 0) / valid.length;
+}
+
+function formatNumber(value, decimals = 1) {
+    return Number(value).toFixed(decimals);
+}
+
+function formatTOI(value) {
+    const totalSeconds = Math.round(number(value) * 60);
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+
+    return minutes + ":" + String(seconds).padStart(2, "0");
+}
+
+function displayDate(value) {
+    if (!value) return "";
+
+    const date = new Date(value + "T12:00:00");
+
+    if (Number.isNaN(date.getTime())) return value;
+
+    return date.toLocaleDateString("en-CA", {
+        month: "short",
+        day: "numeric"
+    });
+}
+
+function getValue(row, key) {
+    return number(row[key]);
+}
+
+function getScore(row) {
+    if (row.petes_score === undefined ||
+        row.opponent_score === undefined ||
+        row.petes_score === "" ||
+        row.opponent_score === "") {
+        return "-";
+    }
+
+    return row.petes_score + "-" + row.opponent_score;
+}
+
+// Convert opponent names to the short codes used on the graph x-axes.
+const OPPONENT_CODES = {
+    "kingston": "KGN",
+    "ottawa": "OTT",
+    "peterborough": "PBO",
+    "oshawa": "OSH",
+    "north bay": "NB",
+    "barrie": "BAR",
+    "sudbury": "SUD",
+    "sault ste marie": "SSM",
+    "sault saint marie": "SSM",
+    "owen sound": "OS",
+    "sarnia": "SAR",
+    "flint": "FLNT",
+    "saginaw": "SAG",
+    "windsor": "WSR",
+    "london": "LDN",
+    "kitchener": "KIT",
+    "guelph": "GUE",
+    "brampton": "BRAM",
+    "brantford": "BFD",
+    "niagara": "NIA",
+    "erie": "ER"
+};
+
+function getOpponentCode(opponent) {
+    const name = String(opponent || "").trim();
+    if (!name) return "";
+
+    // Accept short codes already present in the CSV.
+    const existingCode = name.toUpperCase();
+    const validCodes = Object.values(OPPONENT_CODES);
+    if (validCodes.includes(existingCode)) return existingCode;
+
+    // Normalize punctuation/spacing, then match both exact team names and
+    // longer names such as "Kingston Frontenacs" or "Erie Otters".
+    const normalized = name.toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim()
+        .replace(/\s+/g, " ");
+
+    if (OPPONENT_CODES[normalized]) return OPPONENT_CODES[normalized];
+
+    for (const [teamName, code] of Object.entries(OPPONENT_CODES)) {
+        if (normalized.includes(teamName)) return code;
+    }
+
+    // Leave an unrecognized opponent visible rather than dropping its label.
+    return name;
+}
+
+function getLabels(rows) {
+    return rows.map(row => {
+        const opponentCode = getOpponentCode(row.opponent);
+        return displayDate(row.game_date) +
+            (opponentCode ? " vs " + opponentCode : "");
+    });
+}
+
+function sortedRows(rows) {
+    return [...rows].sort((a, b) => {
+        return new Date(a.game_date) - new Date(b.game_date);
+    });
+}
+
+// --------------------------------------------------
+// EXPONENTIAL MOVING AVERAGE
+// --------------------------------------------------
+
+function calculateEMA(values, period = 5) {
+    if (!values.length) return [];
+
+    const alpha = 2 / (period + 1);
+    const result = [];
+
+    let previous = number(values[0]);
+
+    result.push(previous);
+
+    for (let i = 1; i < values.length; i++) {
+        const current = number(values[i]);
+
+        previous = alpha * current + (1 - alpha) * previous;
+
+        result.push(previous);
+    }
+
+    return result;
+}
+
+// --------------------------------------------------
+// CHART MANAGEMENT
+// --------------------------------------------------
+
+function destroyChart(name) {
+    if (charts[name]) {
+        charts[name].destroy();
+        delete charts[name];
+    }
+}
+
+function makeChart(name, canvasId, config) {
+    destroyChart(name);
+
+    const canvas = document.getElementById(canvasId);
+
+    if (!canvas) return;
+
+    charts[name] = new Chart(canvas, config);
+}
+
+function baseOptions(beginAtZero = false) {
+    return {
+        responsive: true,
+        maintainAspectRatio: false,
+
+        interaction: {
+            intersect: false,
+            mode: "index"
+        },
+
+        plugins: {
+            legend: {
+                position: "bottom",
+                labels: {
+                    boxWidth: window.innerWidth <= 600 ? 10 : 40,
+                    padding: window.innerWidth <= 600 ? 9 : 10,
+                    font: {
+                        size: window.innerWidth <= 600 ? 9 : 12
+                    }
+                }
+            }
+        },
+
+        scales: {
+            y: {
+                beginAtZero: beginAtZero,
+                grid: {
+                    color: "#eeeeee"
+                }
+            },
+
+            x: {
+                grid: {
+                    display: false
+                },
+
+                ticks: {
+                    maxRotation: 45,
+                    minRotation: 0,
+                    autoSkip: true,
+                    maxTicksLimit: window.innerWidth <= 600 ? 5 : 12,
+                    font: {
+                        size: window.innerWidth <= 600 ? 9 : 12
+                    }
+                }
+            }
+        }
+    };
+}
+
+// --------------------------------------------------
+// LOAD DATA
+// --------------------------------------------------
+
+function loadData() {
+    Papa.parse(DATA_URL, {
+        download: true,
+        header: true,
+        skipEmptyLines: true,
+
+        complete: function(results) {
+            if (results.errors && results.errors.length) {
+                console.warn("CSV parsing warnings:", results.errors);
+            }
+
+            allData = results.data.filter(row =>
+                row.player && row.player.trim() !== ""
+            );
+
+            if (!allData.length) {
+                showError(
+                    "The CSV was found, but no player records were loaded. " +
+                    "Please check the CSV contents."
+                );
+                return;
+            }
+
+            initialiseDashboard();
+        },
+
+        error: function(error) {
+            console.error("CSV loading error:", error);
+
+            showError(
+                "Could not load " + DATA_URL + ". " +
+                "Check that the Data folder is beside index.html " +
+                "and the filename matches exactly. Make sure the site " +
+                "is opened through a web server."
+            );
+        }
+    });
+}
+
+function showError(message) {
+    const status = document.getElementById("status");
+
+    status.className = "status error";
+    status.textContent = message;
+}
+
+// --------------------------------------------------
+// INITIALISE
+// --------------------------------------------------
+
+function initialiseDashboard() {
+    const players = [...new Set(
+        allData.map(row => row.player.trim())
+    )].sort();
+
+    const select = document.getElementById("playerSelect");
+
+    select.innerHTML = "";
+
+    players.forEach(player => {
+        const option = document.createElement("option");
+
+        option.value = player;
+        option.textContent = player;
+
+        select.appendChild(option);
+    });
+
+    select.disabled = false;
+
+    select.addEventListener("change", updateDashboard);
+
+    const status = document.getElementById("status");
+
+    status.className = "status info";
+    status.textContent =
+        "Loaded " + allData.length +
+        " player-game records for " + players.length + " players.";
+
+    updateDashboard();
+}
+
+// --------------------------------------------------
+// UPDATE DASHBOARD
+// --------------------------------------------------
+
+function updateDashboard() {
+    const player = document.getElementById("playerSelect").value;
+
+    let rows = allData.filter(row =>
+        row.player.trim() === player
+    );
+
+    rows = sortedRows(rows);
+
+    if (!rows.length) return;
+
+    updateSummary(rows);
+    updateRecentGames(rows);
+    updateInstatChart(rows);
+    updateCorsiChart(rows);
+    updateShotsChart(rows);
+    updateToiChart(rows);
+    updateBattlesChart(rows);
+    updateHomeAwayChart(rows);
+}
+
+// --------------------------------------------------
+// SUMMARY METRICS
+// --------------------------------------------------
+
+function updateSummary(rows) {
+    const recent = rows.slice(-5);
+
+    const goals = rows.reduce((sum, row) =>
+        sum + getValue(row, "goals"), 0);
+
+    const assists = rows.reduce((sum, row) =>
+        sum + getValue(row, "assists"), 0);
+
+    const points = rows.reduce((sum, row) =>
+        sum + getValue(row, "points"), 0);
+
+    document.getElementById("gamesPlayed").textContent = rows.length;
+
+    document.getElementById("avgInstat").textContent =
+        formatNumber(average(rows.map(row =>
+            getValue(row, "instat_index")
+        )), 1);
+
+    document.getElementById("avgToi").textContent =
+        formatTOI(average(rows.map(row =>
+            getValue(row, "toi_minutes")
+        )));
+
+    document.getElementById("last5Instat").textContent =
+        formatNumber(average(recent.map(row =>
+            getValue(row, "instat_index")
+        )), 1);
+
+    document.getElementById("totalGoals").textContent = goals;
+    document.getElementById("totalAssists").textContent = assists;
+    document.getElementById("totalPoints").textContent = points;
+
+    document.getElementById("last5Toi").textContent =
+        formatTOI(average(recent.map(row =>
+            getValue(row, "toi_minutes")
+        )));
+}
+
+// --------------------------------------------------
+// RECENT GAMES
+// --------------------------------------------------
+
+function updateRecentGames(rows) {
+    const recent = [...rows].reverse().slice(0, 10);
+    const tbody = document.getElementById("recentGames");
+
+    tbody.innerHTML = "";
+
+    recent.forEach(row => {
+        const tr = document.createElement("tr");
+
+        const values = [
+            displayDate(row.game_date),
+            row.opponent || "",
+            row.home_away || "",
+            getScore(row),
+            row.result || "",
+            row.instat_index || "",
+            formatTOI(row.toi_minutes),
+            row.goals || 0,
+            row.assists || 0,
+            row.points || 0
+        ];
+
+        values.forEach(value => {
+            const td = document.createElement("td");
+
+            td.textContent = value;
+
+            tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+    });
+}
+
+// --------------------------------------------------
+// INSTAT INDEX PER GAME + EMA
+// --------------------------------------------------
+
+function updateInstatChart(rows) {
+    const values = rows.map(row =>
+        getValue(row, "instat_index")
+    );
+
+    const ema = calculateEMA(values, 5);
+    const labels = getLabels(rows);
+
+    const seasonAverage = average(values);
+
+    makeChart("instat", "instatChart", {
+        type: "line",
+
+        data: {
+            labels: labels,
+
+            datasets: [
+                {
+                    label: "InStat Rating Per Game",
+
+                    data: values,
+
+                    borderColor: "#6F263D",
+                    backgroundColor: "rgba(111,38,61,0.10)",
+
+                    borderWidth: 2.5,
+                    pointRadius: 4,
+                    pointHoverRadius: 7,
+
+                    pointBackgroundColor: "#6F263D",
+
+                    tension: 0.15
+                },
+
+                {
+                    label: "5-Game EMA Trend",
+
+                    data: ema,
+
+                    borderColor: "#222222",
+                    backgroundColor: "transparent",
+
+                    borderWidth: 3,
+                    pointRadius: 0,
+
+                    tension: 0.25
+                },
+
+                {
+                    label: "Season Average",
+
+                    data: rows.map(() => seasonAverage),
+
+                    borderColor: "#999999",
+                    borderDash: [7, 5],
+
+                    borderWidth: 1.5,
+                    pointRadius: 0
+                }
+            ]
+        },
+
+        options: {
+            ...baseOptions(false),
+
+            plugins: {
+                legend: {
+                    position: "bottom"
+                },
+
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return context.dataset.label + ": " +
+                                formatNumber(context.parsed.y, 1);
+                        }
+                    }
+                }
+            },
+
+            scales: {
+                y: {
+                    min: 100,
+                    max: 220,
+
+                    title: {
+                        display: true,
+                        text: "InStat Index"
+                    },
+
+                    grid: {
+                        color: "#eeeeee"
+                    }
+                },
+
+                x: {
+                    grid: {
+                        display: false
+                    },
+
+                    ticks: {
+                        maxRotation: 45,
+                        minRotation: 0,
+                        autoSkip: true,
+                        maxTicksLimit: window.innerWidth <= 600 ? 5 : 14,
+                        font: {
+                            size: window.innerWidth <= 600 ? 9 : 12
+                        }
+                    }
+                }
+            }
+        }
+    });
+}
+
+// --------------------------------------------------
+// CORSI
+// --------------------------------------------------
+
+function updateCorsiChart(rows) {
+    const labels = getLabels(rows);
+
+    const plus = rows.map(row =>
+        getValue(row, "corsi_plus")
+    );
+
+    const minus = rows.map(row =>
+        getValue(row, "corsi_minus")
+    );
+
+    const net = rows.map(row => {
+        if (row["corsi_for%"] !== undefined &&
+            row["corsi_for%"] !== "") {
+            return getValue(row, "corsi_for%");
+        }
+
+        return getValue(row, "corsi_plus") -
+            getValue(row, "corsi_minus");
+    });
+
+    makeChart("corsi", "corsiChart", {
+        type: "bar",
+
+        data: {
+            labels: labels,
+
+            datasets: [
+                {
+                    label: "Corsi+",
+                    data: plus,
+                    backgroundColor: "#6F263D"
+                },
+
+                {
+                    label: "Corsi-",
+                    data: minus,
+                    backgroundColor: "#b9b9b9"
+                },
+
+                {
+                    label: "Net Corsi",
+                    data: net,
+
+                    type: "line",
+                    borderColor: "#222222",
+
+                    borderWidth: 2,
+                    pointRadius: 3
+                }
+            ]
+        },
+
+        options: baseOptions(true)
+    });
+}
+
+// --------------------------------------------------
+// SHOTS
+// --------------------------------------------------
+
+function updateShotsChart(rows) {
+    makeChart("shots", "shotsChart", {
+        type: "bar",
+
+        data: {
+            labels: getLabels(rows),
+
+            datasets: [
+                {
+                    label: "Shots",
+                    data: rows.map(row =>
+                        getValue(row, "shots")
+                    ),
+                    backgroundColor: "#6F263D"
+                },
+
+                {
+                    label: "Shots on Goal",
+                    data: rows.map(row =>
+                        getValue(row, "shots_on_goal")
+                    ),
+                    backgroundColor: "#c7aab3"
+                }
+            ]
+        },
+
+        options: baseOptions(true)
+    });
+}
+
+// --------------------------------------------------
+// TIME ON ICE
+// --------------------------------------------------
+
+function updateToiChart(rows) {
+    makeChart("toi", "toiChart", {
+        type: "bar",
+
+        data: {
+            labels: getLabels(rows),
+
+            datasets: [
+                {
+                    label: "Even Strength",
+                    data: rows.map(row =>
+                        getValue(row, "ev_toi")
+                    ),
+                    backgroundColor: "#6F263D",
+                    stack: "toi"
+                },
+
+                {
+                    label: "Power Play",
+                    data: rows.map(row =>
+                        getValue(row, "pp_toi")
+                    ),
+                    backgroundColor: "#c58a9d",
+                    stack: "toi"
+                },
+
+                {
+                    label: "Penalty Kill",
+                    data: rows.map(row =>
+                        getValue(row, "sh_toi")
+                    ),
+                    backgroundColor: "#888888",
+                    stack: "toi"
+                },
+
+                {
+                    label: "Total TOI",
+                    data: rows.map(row =>
+                        getValue(row, "toi_minutes")
+                    ),
+
+                    type: "line",
+                    borderColor: "#222222",
+
+                    borderWidth: 2,
+                    pointRadius: 2
+                }
+            ]
+        },
+
+        options: {
+            ...baseOptions(true),
+
+            scales: {
+                x: {
+                    stacked: true,
+                    grid: { display: false }
+                },
+
+                y: {
+                    stacked: true,
+                    beginAtZero: true,
+
+                    title: {
+                        display: true,
+                        text: "Minutes"
+                    }
+                }
+            }
+        }
+    });
+}
+
+// --------------------------------------------------
+// PUCK BATTLES
+// --------------------------------------------------
+
+function updateBattlesChart(rows) {
+    makeChart("battles", "battlesChart", {
+        type: "bar",
+
+        data: {
+            labels: getLabels(rows),
+
+            datasets: [
+                {
+                    label: "Battles",
+                    data: rows.map(row =>
+                        getValue(row, "puck_battles")
+                    ),
+                    backgroundColor: "#b9b9b9"
+                },
+
+                {
+                    label: "Battles Won",
+                    data: rows.map(row =>
+                        getValue(row, "puck_battles_won")
+                    ),
+                    backgroundColor: "#6F263D"
+                },
+
+                {
+                    label: "Win %",
+                    data: rows.map(row =>
+                        getValue(row, "puck_battles_pct")
+                    ),
+
+                    type: "line",
+                    yAxisID: "y1",
+
+                    borderColor: "#222222",
+                    borderWidth: 2,
+                    pointRadius: 3
+                }
+            ]
+        },
+
+        options: {
+            ...baseOptions(true),
+
+            scales: {
+                x: {
+                    grid: { display: false }
+                },
+
+                y: {
+                    beginAtZero: true,
+
+                    title: {
+                        display: true,
+                        text: "Number of Battles"
+                    }
+                },
+
+                y1: {
+                    beginAtZero: true,
+                    max: 100,
+
+                    position: "right",
+
+                    grid: {
+                        drawOnChartArea: false
+                    },
+
+                    title: {
+                        display: true,
+                        text: "Win Percentage"
+                    }
+                }
+            }
+        }
+    });
+}
+
+// --------------------------------------------------
+// HOME VS AWAY
+// --------------------------------------------------
+
+function updateHomeAwayChart(rows) {
+    const values = rows.map(row =>
+        getValue(row, "instat_index")
+    );
+
+    const locations = rows.map(row =>
+        String(row.home_away || "").toLowerCase()
+    );
+
+    const homeValues = values.filter((value, i) =>
+        locations[i].includes("home")
+    );
+
+    const awayValues = values.filter((value, i) =>
+        locations[i].includes("away")
+    );
+
+    const homeAverage = average(homeValues);
+    const awayAverage = average(awayValues);
+
+    makeChart("homeAway", "homeAwayChart", {
+        type: "bar",
+
+        data: {
+            labels: getLabels(rows),
+
+            datasets: [
+                {
+                    label: "InStat Index",
+
+                    data: values,
+
+                    backgroundColor: rows.map(row =>
+                        String(row.home_away || "")
+                            .toLowerCase()
+                            .includes("home")
+                            ? "#6F263D"
+                            : "#b9b9b9"
+                    )
+                },
+
+                {
+                    label: "Home Average",
+
+                    data: rows.map(() =>
+                        homeValues.length ? homeAverage : null
+                    ),
+
+                    type: "line",
+
+                    borderColor: "#6F263D",
+                    borderDash: [6, 5],
+
+                    pointRadius: 0,
+                    borderWidth: 2
+                },
+
+                {
+                    label: "Away Average",
+
+                    data: rows.map(() =>
+                        awayValues.length ? awayAverage : null
+                    ),
+
+                    type: "line",
+
+                    borderColor: "#777777",
+                    borderDash: [6, 5],
+
+                    pointRadius: 0,
+                    borderWidth: 2
+                }
+            ]
+        },
+
+        options: {
+            ...baseOptions(false),
+
+            scales: {
+                y: {
+                    min: 100,
+                    max: 220,
+
+                    title: {
+                        display: true,
+                        text: "InStat Index"
+                    }
+                },
+
+                x: {
+                    grid: { display: false }
+                }
+            }
+        }
+    });
+}
+
+// --------------------------------------------------
+// START DASHBOARD
+// --------------------------------------------------
+
+loadData();
+
+</script>
+
+</body>
+</html>
