@@ -48,8 +48,10 @@ h2 { margin:11px 0 6px; color:var(--maroon); font-size:12px; text-transform:uppe
 .dot { position:absolute; top:1px; width:9px; height:9px; margin-left:-4px; border-radius:50%; background:var(--maroon); }
 .axis { display:flex; justify-content:space-between; color:var(--muted); font-size:8px; }
 .percentile-row { display:grid; grid-template-columns:125px 48px 1fr 30px; gap:6px; align-items:center; margin:4px 0; font-size:9px; }
-.track { height:9px; background:#ECEDEF; position:relative; }
-.fill { height:100%; background:var(--maroon); }
+.track { height:9px; background:#ECEDEF; position:relative; overflow:visible; }
+.track::after { content:""; position:absolute; z-index:2; left:50%; top:-3px; bottom:-3px; border-left:1.5px dotted #333; pointer-events:none; }
+.fill { height:100%; background:var(--maroon); position:relative; z-index:1; }
+.fill.below-average { background:#AEB3B9; }
 @media(max-width:600px) {
   .sheet { width:calc(100% - 12px); padding:12px; }
   .top h1 { font-size:19px; }
@@ -241,6 +243,9 @@ function summarise(name, games) {
     toi:mean(games.map(d => num(d.toi_minutes))),
     goals, assists, points,
     ppg:games.length ? points/games.length : null,
+    totalToi:sum(games,"toi_minutes"),
+    points60:sum(games,"toi_minutes") > 0 ? points / sum(games,"toi_minutes") * 60 : null,
+    shotsAttempts60:sum(games,"toi_minutes") > 0 ? sum(games,"shots") / sum(games,"toi_minutes") * 60 : null,
     shots:mean(games.map(d => num(d.shots))),
     sog:shotsOnGoalPerGame(games),
     cf:corsiForPercent(games),
@@ -331,8 +336,8 @@ function drawPercentiles(me) {
     .filter(p => p.games >= MINIMUM_GAMES);
   const metrics = [
     ["Average InStat","instat",v=>v.toFixed(1)],
-    ["Points per game","ppg",v=>v.toFixed(2)],
-    ["Shots on goal / game","sog",v=>v.toFixed(1)],
+    ["Points per 60","points60",v=>v.toFixed(2)],
+    ["Shot attempts per 60","shotsAttempts60",v=>v.toFixed(2)],
     ["Corsi For %","cf",v=>v.toFixed(1)+"%"],
     ["Puck battle win %","battles",v=>v.toFixed(1)+"%"]
   ];
@@ -344,14 +349,14 @@ function drawPercentiles(me) {
     const value = document.createElement("strong"); value.textContent = me[key] === null ? "-" : fmt(me[key]);
     const track = document.createElement("div"); track.className = "track";
     if (rank !== null) {
-      const fill = document.createElement("div"); fill.className = "fill"; fill.style.width = rank + "%"; track.appendChild(fill);
+      const fill = document.createElement("div"); fill.className = "fill" + (rank < 50 ? " below-average" : ""); fill.style.width = rank + "%"; track.appendChild(fill);
     }
     const rankText = document.createElement("strong"); rankText.textContent = rank === null ? "-" : rank;
     row.append(name,value,track,rankText); box.appendChild(row);
   });
   document.getElementById("rank-note").textContent =
     me.games >= MINIMUM_GAMES
-      ? "Percentile among Petes players with at least " + MINIMUM_GAMES + " games. 100 is highest; 50 is approximately the team middle."
+      ? "Percentile among Petes players with at least " + MINIMUM_GAMES + " games. 100 is highest. The dotted line marks the 50th percentile; bars below 50 are grey and bars at or above 50 are Petes maroon."
       : "Percentiles are not shown until the player has at least " + MINIMUM_GAMES + " games.";
 }
 
