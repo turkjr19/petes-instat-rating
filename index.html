@@ -560,6 +560,10 @@ tr:nth-child(even) {
 
 const DATA_URL = "Data/petes_player_game_stats.csv";
 
+// Players excluded from all dashboard views and team comparisons.
+const EXCLUDED_PLAYERS = new Set(['adduono', 'brooks', 'chavez', 'marentette', 'radley', 'raynor']);
+
+
 // --------------------------------------------------
 // GLOBAL VARIABLES
 // --------------------------------------------------
@@ -806,7 +810,9 @@ function loadData() {
             }
 
             allData = results.data.filter(row =>
-                row.player && row.player.trim() !== ""
+                row.player &&
+                row.player.trim() !== "" &&
+                !EXCLUDED_PLAYERS.has(row.player.trim().toLowerCase())
             );
 
             if (!allData.length) {

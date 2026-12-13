@@ -122,6 +122,10 @@ h2 { margin:11px 0 6px; color:var(--maroon); font-size:12px; text-transform:uppe
 "use strict";
 
 const DATA_URL = "Data/petes_player_game_stats.csv";
+
+// Keep excluded players out of the player list and every team comparison.
+const EXCLUDED_PLAYERS = new Set(['adduono', 'brooks', 'chavez', 'marentette', 'radley', 'raynor']);
+
 const LOGO_FALLBACK = "petes_logo.jpeg";
 const MINIMUM_GAMES = 5;
 
@@ -481,7 +485,8 @@ async function loadSummary() {
     if (!response.ok) throw new Error("Could not load " + DATA_URL);
     const csvText = await response.text();
     data = Papa.parse(csvText,{header:true,skipEmptyLines:true,dynamicTyping:false}).data
-      .filter(row=>row.player && String(row.player).trim()!=="");
+      .filter(row=>row.player && String(row.player).trim()!=="")
+      .filter(row=>!EXCLUDED_PLAYERS.has(String(row.player).trim().toLowerCase()));
     if (!data.length) throw new Error("The CSV loaded but contained no player records.");
 
     playerNames = [...new Set(data.map(d=>String(d.player).trim()))].sort((a,b)=>a.localeCompare(b));
