@@ -31,6 +31,9 @@ body { margin: 0; background: var(--background); color: var(--text); font-family
 .logo { margin-left:auto; max-width:112px; height:58px; object-fit:contain; }
 h2 { margin:11px 0 6px; color:var(--maroon); font-size:12px; text-transform:uppercase; letter-spacing:.6px; }
 .tiles { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:5px; }
+.tiles.season-tiles { grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+.tiles.season-tiles .tile { padding:6px 2px; }
+.tiles.season-tiles .tile strong { font-size:15px; }
 .tiles.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
 .tile { min-width:0; border-top:3px solid var(--maroon); background:#F5F5F6; padding:6px 4px; text-align:center; }
 .tile span { display:block; color:var(--muted); font-size:8px; line-height:1.2; text-transform:uppercase; }
@@ -90,7 +93,7 @@ h2 { margin:11px 0 6px; color:var(--maroon); font-size:12px; text-transform:uppe
   </div>
 
   <h2>Season Summary</h2>
-  <div class="tiles" id="season"></div>
+  <div class="tiles season-tiles" id="season"></div>
 
   <h2>Deployment (average per game)</h2>
   <div class="tiles four" id="role"></div>
@@ -116,6 +119,18 @@ h2 { margin:11px 0 6px; color:var(--maroon); font-size:12px; text-transform:uppe
   <h2>Team Percentiles</h2>
   <div id="percentiles"></div>
   <p class="small" id="rank-note"></p>
+
+  <h2 id="complete-log-title">Complete Game Log</h2>
+  <p class="small" id="complete-log-note"></p>
+  <div style="overflow-x:auto;">
+    <table class="recent-table">
+      <thead><tr>
+        <th>Date / Opponent</th><th>Location</th><th>Score</th><th>Result</th>
+        <th>InStat</th><th>TOI</th><th>Goals</th><th>Assists</th><th>Points</th>
+      </tr></thead>
+      <tbody id="complete-game-log"></tbody>
+    </table>
+  </div>
 </main>
 
 <script>
@@ -246,6 +261,7 @@ function summarise(name, games) {
     instat:mean(ratings),
     toi:mean(games.map(d => num(d.toi_minutes))),
     goals, assists, points,
+    shootingPct:sum(games,"shots_on_goal") > 0 ? goals / sum(games,"shots_on_goal") * 100 : null,
     ppg:games.length ? points/games.length : null,
     totalToi:sum(games,"toi_minutes"),
     points60:sum(games,"toi_minutes") > 0 ? points / sum(games,"toi_minutes") * 60 : null,
@@ -434,6 +450,28 @@ function drawRecent(games) {
     Math.abs(diff).toFixed(1) + " points.");
 }
 
+function drawCompleteGameLog(name,games) {
+  const body=document.getElementById("complete-game-log");
+  body.innerHTML="";
+  document.getElementById("complete-log-title").textContent="Complete Game Log — "+name;
+  document.getElementById("complete-log-note").textContent=
+    games.length+" games found in the player statistics CSV. The list is chronological; compare it with the schedule to identify any missing player-game records.";
+  games.forEach(d=>{
+    const tr=document.createElement("tr");
+    const opponent=opponentCode(d.opponent);
+    const gameLabel=displayDate(d.game_date)+(opponent?" vs "+opponent:"");
+    const score=(d.petes_score!==undefined && d.petes_score!=="" &&
+      d.opponent_score!==undefined && d.opponent_score!=="")
+      ? d.petes_score+"-"+d.opponent_score : "-";
+    const g=count(d.goals),a=count(d.assists);
+    [gameLabel,d.home_away||"",score,d.result||"-",format(num(d.instat_index)),
+      formatTOI(num(d.toi_minutes)),g,a,g+a].forEach(value=>{
+        const td=document.createElement("td");td.textContent=value;tr.appendChild(td);
+      });
+    body.appendChild(tr);
+  });
+}
+
 function showPlayer(name) {
   const games = gamesFor(name);
   if (!games.length) return;
@@ -458,7 +496,8 @@ function showPlayer(name) {
     ["Average TOI",formatTOI(me.toi)],
     ["Goals",me.goals],
     ["Assists",me.assists],
-    ["Points",me.points]
+    ["Points",me.points],
+    ["SH%",me.shootingPct === null ? "-" : format(me.shootingPct,1) + "%"]
   ]);
 
   const pp = mean(games.map(d=>num(d.pp_toi)));
@@ -474,6 +513,7 @@ function showPlayer(name) {
 
   drawForm(games);
   drawRecent(games);
+  drawCompleteGameLog(name,games);
   drawConsistency(games);
   drawPercentiles(me);
   document.title = name + " | Peterborough Petes Player Summary";
@@ -486,6 +526,12 @@ async function loadSummary() {
     const csvText = await response.text();
     data = Papa.parse(csvText,{header:true,skipEmptyLines:true,dynamicTyping:false}).data
       .filter(row=>row.player && String(row.player).trim()!=="")
+      .map(row=>({
+        ...row,
+        player: String(row.player).trim().toLowerCase()==="cooper"
+          ? "Dennis"
+          : String(row.player).trim()
+      }))
       .filter(row=>!EXCLUDED_PLAYERS.has(String(row.player).trim().toLowerCase()));
     if (!data.length) throw new Error("The CSV loaded but contained no player records.");
 

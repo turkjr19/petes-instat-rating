@@ -477,7 +477,7 @@ tr:nth-child(even) {
     <!-- RECENT GAMES -->
 
     <section class="panel">
-        <h2>Recent Game Performance</h2>
+        <h2>Recent 10 Game Performance</h2>
 
         <div class="table-wrap">
             <table>
@@ -548,6 +548,31 @@ tr:nth-child(even) {
         </section>
 
     </div>
+
+    <!-- COMPLETE PLAYER GAME LOG -->
+    <section class="panel">
+        <h2 id="completeGameLogTitle">Complete Game Log</h2>
+        <p id="completeGameLogNote" class="status info" style="margin-top:-8px;">All games recorded for the selected player.</p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Opponent</th>
+                        <th>Location</th>
+                        <th>Score</th>
+                        <th>Result</th>
+                        <th>InStat</th>
+                        <th>TOI</th>
+                        <th>Goals</th>
+                        <th>Assists</th>
+                        <th>Points</th>
+                    </tr>
+                </thead>
+                <tbody id="completeGameLog"></tbody>
+            </table>
+        </div>
+    </section>
 
 </main>
 
@@ -809,11 +834,18 @@ function loadData() {
                 console.warn("CSV parsing warnings:", results.errors);
             }
 
-            allData = results.data.filter(row =>
-                row.player &&
-                row.player.trim() !== "" &&
-                !EXCLUDED_PLAYERS.has(row.player.trim().toLowerCase())
-            );
+            // Cooper is a known InStat naming error for Dennis.
+            // Normalize before building player lists or calculating totals so
+            // those game records are included in Dennis's season.
+            allData = results.data
+                .filter(row => row.player && row.player.trim() !== "")
+                .map(row => ({
+                    ...row,
+                    player: row.player.trim().toLowerCase() === "cooper"
+                        ? "Dennis"
+                        : row.player.trim()
+                }))
+                .filter(row => !EXCLUDED_PLAYERS.has(row.player.toLowerCase()));
 
             if (!allData.length) {
                 showError(
@@ -904,6 +936,7 @@ function updateDashboard() {
 
     updateSummary(rows);
     updateRecentGames(rows);
+    updateCompleteGameLog(rows);
     updateInstatChart(rows);
     updateCorsiChart(rows);
     updateShotsChart(rows);
@@ -989,6 +1022,41 @@ function updateRecentGames(rows) {
             tr.appendChild(td);
         });
 
+        tbody.appendChild(tr);
+    });
+}
+
+function updateCompleteGameLog(rows) {
+    const tbody = document.getElementById("completeGameLog");
+    const title = document.getElementById("completeGameLogTitle");
+    const note = document.getElementById("completeGameLogNote");
+
+    tbody.innerHTML = "";
+    title.textContent = "Complete Game Log — " +
+        document.getElementById("playerSelect").value;
+    note.textContent = rows.length + " games found in the player statistics CSV. " +
+        "Check this list against the games you expect the player to have played.";
+
+    // Keep the complete log in chronological order so missing dates are easy to spot.
+    rows.forEach(row => {
+        const tr = document.createElement("tr");
+        const values = [
+            displayDate(row.game_date),
+            getOpponentCode(row.opponent),
+            row.home_away || "",
+            getScore(row),
+            row.result || "",
+            row.instat_index || "",
+            formatTOI(row.toi_minutes),
+            row.goals || 0,
+            row.assists || 0,
+            row.points || 0
+        ];
+        values.forEach(value => {
+            const td = document.createElement("td");
+            td.textContent = value;
+            tr.appendChild(td);
+        });
         tbody.appendChild(tr);
     });
 }
