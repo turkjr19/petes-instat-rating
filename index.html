@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petes InStat Data Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f0ed; --card:#ffffff; --ink:#1b1d22; --muted:#6b6f78; --line:#e3e0db;
+  --head:#16181d; --head-ink:#ffffff; --accent:#b3202f; --accent-soft:#f7e6e8;
+  --win:#1f7a4d; --loss:#b3202f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{background:var(--head);color:var(--head-ink);border-bottom:4px solid var(--accent)}
+.bar{max-width:1200px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:16px}
+.logo{min-width:64px;height:64px;flex:none;display:grid;place-items:center}
+.logo img{height:64px;width:auto;display:block}
+.logo .fallback{font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;border:2px solid #fff;padding:10px 8px;border-radius:6px;white-space:nowrap}
+.title{flex:1;min-width:0}
+h1{margin:0;font:700 clamp(24px,4.5vw,40px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.sub{margin-top:4px;color:#c4c7ce;font-size:14px}
+.updated{align-self:flex-end;font-size:13px;color:#c4c7ce;white-space:nowrap}
+main{max-width:1200px;margin:0 auto;padding:16px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.seg{display:inline-flex;background:#e4e1dc;border-radius:10px;padding:3px}
+.seg button{border:0;background:transparent;font:600 15px Barlow,sans-serif;padding:8px 16px;border-radius:8px;color:var(--muted);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.sort{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.sort select{font:500 15px Barlow,sans-serif;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media (max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.updated{display:none}.logo{min-width:48px;height:48px}.logo img{height:48px}.logo .fallback{font-size:16px;padding:8px 6px}.stat b{font-size:18px}.row{gap:2px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card.out{opacity:.55}
+.top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 0}
+.num{font:700 20px "Barlow Condensed",sans-serif;color:var(--accent)}
+.pos{font-size:12px;font-weight:600;color:var(--muted);background:var(--bg);border-radius:6px;padding:2px 7px}
+.photo{width:88px;height:88px;border-radius:50%;margin:8px auto 6px;background:var(--accent-soft);overflow:hidden;display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo span{font:700 34px "Barlow Condensed",sans-serif;color:var(--accent)}
+.name{text-align:center;font:600 20px/1.1 "Barlow Condensed",sans-serif;padding:0 8px;text-transform:uppercase;letter-spacing:.02em}
+.meta{text-align:center;font-size:12px;color:var(--muted);min-height:16px;margin-top:2px}
+.rows{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.row{display:grid;gap:6px;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding-top:8px}
+.row.two{grid-template-columns:repeat(2,1fr)}
+.stat{text-align:center}
+.stat b{display:block;font:700 22px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat i{display:block;font:normal 600 11px Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.stat.hl b{color:var(--accent)}
+.dnd{text-align:center;font-size:13px;color:var(--muted);padding:8px 0}
+.msg{padding:40px 16px;text-align:center;color:var(--muted)}
+.msg b{color:var(--ink)}
+footer{max-width:1200px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo" id="logo"><img src="logo.png" alt="Peterborough Petes" onerror="this.parentNode.innerHTML='<div class=fallback>PETES</div>'"></div>
+    <div class="title">
+      <h1>InStat Data Dashboard</h1>
+      <div class="sub" id="sub"></div>
+    </div>
+    <div class="updated" id="updated"></div>
+  </div>
+</header>
+<main>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="View">
+      <button id="vLast" aria-pressed="true">Last game</button>
+      <button id="vSeason" aria-pressed="false">Season</button>
+    </div>
+    <label class="sort">Sort by
+      <select id="sort">
+        <option value="jersey">Jersey number</option>
+        <option value="points">Points</option>
+        <option value="goals">Goals</option>
+        <option value="sog">Shots on goal</option>
+        <option value="toi">Time on ice</option>
+        <option value="name">Name</option>
+      </select>
+    </label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="msg" id="msg">Loading…</div>
+</main>
+<footer>Season view shows totals; time on ice is the per-game average. Player photos: players/&lt;jersey&gt;.jpg</footer>
+
+<script>
+const CSV_FILE = "petes_skater_stats_validation.csv";
+const NUM = ["jersey","goals","assists","points","toi_minutes","pp_toi_minutes","pk_toi_minutes","sat","sog"];
+let games = [], players = [], view = "last", lastDate = "";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function parseCSV(text){
+  const rows = []; let row = [], cur = "", q = false;
+  for (let i = 0; i < text.length; i++){
+    const c = text[i];
+    if (q){
+      if (c === '"' && text[i+1] === '"'){ cur += '"'; i++; }
+      else if (c === '"') q = false;
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ","){ row.push(cur); cur = ""; }
+    else if (c === "\n" || c === "\r"){
+      if (c === "\r" && text[i+1] === "\n") i++;
+      row.push(cur); cur = "";
+      if (row.length > 1 || row[0] !== "") rows.push(row);
+      row = [];
+    } else cur += c;
+  }
+  if (cur !== "" || row.length){ row.push(cur); rows.push(row); }
+  const head = rows.shift();
+  return rows.map(r => Object.fromEntries(head.map((h, i) => [h.trim(), (r[i] ?? "").trim()])));
+}
+
+function mmss(min){
+  if (min == null || isNaN(min)) return "–";
+  const t = Math.round(min * 60);
+  return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0");
+}
+function niceDate(iso){
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("en-CA", {month:"short", day:"numeric", year:"numeric"});
+}
+
+function build(rows){
+  rows.forEach(r => NUM.forEach(k => r[k] = r[k] === "" ? 0 : Number(r[k])));
+  games = [...new Set(rows.map(r => r.game_date))].sort();
+  lastDate = games[games.length - 1];
+  const byJersey = new Map();
+  rows.forEach(r => {
+    if (!byJersey.has(r.jersey)) byJersey.set(r.jersey, []);
+    byJersey.get(r.jersey).push(r);
+  });
+  players = [...byJersey.entries()].map(([jersey, rs]) => {
+    rs.sort((a, b) => a.game_date.localeCompare(b.game_date));
+    const latest = rs[rs.length - 1];
+    const sum = k => rs.reduce((s, r) => s + r[k], 0);
+    const last = rs.find(r => r.game_date === lastDate) || null;
+    return {
+      jersey, name: latest.player, position: latest.position, last,
+      season: {
+        gp: rs.length, goals: sum("goals"), assists: sum("assists"), points: sum("points"),
+        sat: sum("sat"), sog: sum("sog"),
+        toi_minutes: sum("toi_minutes") / rs.length,
+        pp_toi_minutes: sum("pp_toi_minutes") / rs.length,
+        pk_toi_minutes: sum("pk_toi_minutes") / rs.length
+      }
+    };
+  });
+  const g = rows.find(r => r.game_date === lastDate);
+  document.getElementById("updated").textContent = "Updated " + niceDate(lastDate);
+  document.getElementById("sub").textContent =
+    `Last game: ${g.result} ${g.petes_score}–${g.opponent_score} ${g.home_away === "Home" ? "vs" : "at"} ${g.opponent} · ${niceDate(lastDate)}`;
+}
+
+function stat(label, value, hl){
+  return `<div class="stat${hl ? " hl" : ""}"><b>${esc(value)}</b><i>${esc(label)}</i></div>`;
+}
+
+function render(){
+  const key = document.getElementById("sort").value;
+  const data = players.map(p => ({p, s: view === "last" ? p.last : p.season}));
+  const val = ({p, s}) => key === "name" ? p.name.split(" ").slice(-1)[0] :
+    key === "jersey" ? p.jersey : key === "toi" ? (s ? s.toi_minutes : -1) : (s ? s[key] : -1);
+  data.sort((a, b) => {
+    const x = val(a), y = val(b);
+    if (key === "name") return x.localeCompare(y);
+    return key === "jersey" ? x - y : (y - x) || (a.p.jersey - b.p.jersey);
+  });
+  document.getElementById("grid").innerHTML = data.map(({p, s}) => {
+    const played = !!s;
+    const meta = view === "season" ? `${p.season.gp} GP · avg time on ice` : (played ? "" : "Did not play");
+    const body = played ? `
+      <div class="row">${stat("TOI", mmss(s.toi_minutes))}${stat("PP TOI", mmss(s.pp_toi_minutes))}${stat("PK TOI", mmss(s.pk_toi_minutes))}</div>
+      <div class="row">${stat("G", s.goals, s.goals > 0)}${stat("A", s.assists, s.assists > 0)}${stat("PTS", s.points, s.points > 0)}</div>
+      <div class="row two">${stat("SAT", s.sat)}${stat("SOG", s.sog)}</div>` : `<div class="dnd">–</div>`;
+    return `<article class="card${played ? "" : " out"}">
+      <div class="top"><span class="num">#${p.jersey}</span><span class="pos">${esc(p.position)}</span></div>
+      <div class="photo"><img src="players/${p.jersey}.jpg" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${p.jersey}'}))"></div>
+      <div class="name">${esc(p.name)}</div>
+      <div class="meta">${meta}</div>
+      <div class="rows">${body}</div>
+    </article>`;
+  }).join("");
+}
+
+function setView(v){
+  view = v;
+  document.getElementById("vLast").setAttribute("aria-pressed", v === "last");
+  document.getElementById("vSeason").setAttribute("aria-pressed", v === "season");
+  render();
+}
+document.getElementById("vLast").onclick = () => setView("last");
+document.getElementById("vSeason").onclick = () => setView("season");
+document.getElementById("sort").onchange = render;
+
+fetch(CSV_FILE + "?v=" + Date.now())
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => { build(parseCSV(t)); document.getElementById("msg").remove(); render(); })
+  .catch(e => {
+    document.getElementById("msg").innerHTML =
+      `<b>Could not load ${CSV_FILE}.</b><br>Make sure it is in the same folder as index.html. ` +
+      `If you opened this file straight from your computer, view it from your website instead (browsers block local file loading).`;
+  });
+</script>
+</body>
+</html>
